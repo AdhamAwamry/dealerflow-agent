@@ -14,18 +14,18 @@
 ## How it works
 
 ```mermaid
-flowchart LR
-    A["Customer message<br/>WhatsApp · Facebook · Instagram · Web"] --> B{"Brain<br/>(mock rules or Claude)"}
-    B -->|sales, test drive, service| C["Save lead"]
-    B -->|complaint| G["Escalate<br/>high priority"]
-    B -->|greeting / spam| F
-    C --> D{"Booking<br/>needed?"}
-    D -->|yes| E["Check slots<br/>hold 2 h, or suggest<br/>2 nearest times"]
-    D -->|no| F["Draft reply<br/>English or Egyptian Arabic"]
+flowchart TD
+    A["Customer message: WhatsApp, Facebook, Instagram, website"] --> B{"Brain: mock rules or Claude"}
+    B -->|"sales, test drive, service"| C["Save lead"]
+    B -->|"complaint"| G["Escalate with high priority"]
+    B -->|"greeting or spam"| F["Draft reply in English or Egyptian Arabic"]
+    C --> D{"Booking needed?"}
+    D -->|"yes"| E["Check slots: hold 2 hours or suggest 2 nearest times"]
+    D -->|"no"| F
     E --> F
     G --> F
-    F --> H["Staff approve / edit / reject"]
-    H --> I[("SQLite database<br/>+ action log")]
+    F --> H["Staff approve, edit or reject"]
+    H --> I[("SQLite database and action log")]
     I --> J["KPI dashboard"]
 ```
 
