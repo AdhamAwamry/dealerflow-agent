@@ -11,6 +11,18 @@
 | **Solution** | An agent that reads each message, finds the intent and details, holds a free slot, drafts a reply in the customer's language, and logs everything, with staff approval and a KPI dashboard. |
 | **Result** | 100% of requests saved as leads, 0 double-bookings (enforced by the database), every action logged, 89 automatic tests. Honest weak spot: the rule-based brain recognises only 60% of intents on unseen messages, which is why a Claude brain is built in. |
 
+## Screenshots
+
+**Approval page** — the agent understood a Franco message ("3ayez a3mel test drive lel Jeep Compass yom el sabt el sob7"), held Saturday 10:00, and drafted a reply in Egyptian Arabic. Staff approve, edit or reject.
+
+![Approval page](docs/images/approval.png)
+
+**Branch Manager dashboard** — KPI scorecard with the targets from the business analysis (screenshot taken right after a demo reset, before any staff decisions).
+
+![KPI scorecard](docs/images/dashboard.png)
+
+![Dashboard charts](docs/images/dashboard-charts.png)
+
 ## How it works
 
 ```mermaid
