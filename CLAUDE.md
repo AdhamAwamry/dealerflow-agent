@@ -42,5 +42,5 @@ Use case diagram: `docs/diagrams/use-case.svg` (source: `use-case.dot`, render w
 6. ✅ Human approval step (`src/approval.py` rules + `src/approval_app.py` Streamlit page; run `streamlit run src/approval_app.py`; 60 tests pass)
 7. 🟡 Real Claude API replacing mock mode: BUILT (`src/claude_brain.py`, structured outputs instead of tool use: Claude only understands, Python decides bookings; 12 tests with a fake client). NOT yet run live: Adham chose not to pay for API credit now (personal learning project). Do not ask for a key again unless he brings it up.
 8. ✅ Test accuracy against labeled messages (KPI: > 90% correct intent). `src/evaluate.py`, unseen test set `data/test_messages.csv` (40). Result: mock brain 60% intent on the test set (FAIL), details 98–100%. Do NOT tune the mock rules on the test set; any rule change needs a new, fresh test set. Claude brain not measured (no API key).
-9. ⬜ KPI dashboard
+9. ✅ KPI dashboard (`src/kpis.py` + `src/dashboard_app.py`, Streamlit + Altair; palette validated light/dark; run `streamlit run src/dashboard_app.py`)
 10. ⬜ README, demo video, resume bullet

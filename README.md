@@ -52,6 +52,7 @@ copy .env.example .env
 python src/database.py                 # build the database with the sample data
 python src/agent.py                    # the agent processes all new messages
 streamlit run src/approval_app.py      # approval screen: open http://localhost:8501
+streamlit run src/dashboard_app.py     # KPI dashboard (in a second terminal: it opens on the next free port)
 python -m unittest discover tests -v   # run the automatic tests
 ```
 
@@ -98,6 +99,22 @@ Claude only *understands* the message: booking decisions stay in tested Python c
 separate from a Claude.ai subscription), put it in `.env` as `ANTHROPIC_API_KEY=sk-ant-...` and set `USE_MOCK=false`.
 Never commit `.env` (it is in `.gitignore`).
 
+## KPI dashboard (Branch Manager)
+`streamlit run src/dashboard_app.py` shows the KPIs from the business analysis, live from the database:
+
+| KPI (target) | Shown as |
+|---|---|
+| Leads lost without reply (close to 0) | replies sent vs. not answered yet, reply status chart |
+| Leads saved in the system (100%) | requests saved as leads |
+| Double-bookings (0) | slots with more than one active booking |
+| Correct intent classification (> 90%) | step 8 test set result + accuracy per intent with the 90% target line |
+| First response time (< 5 min) | average minutes from the agent's draft to the staff decision* |
+
+Plus: messages by intent and channel, slots for the next 14 days (free / held / booked), and the complaints list.
+Every chart has hover details and a data table; colours are colour-blind safe in light and dark mode.
+
+\* The sample messages have invented "received" times, so in the demo the dashboard measures draft → decision with real clock times.
+
 ## Accuracy (KPI: > 90% correct intent)
 Measured on **40 unseen test messages** (`data/test_messages.csv`, committed before the first evaluation).
 The 30 sample messages are only a tuning set: the mock rules were written on them, so their 100% is not a real score.
@@ -122,4 +139,4 @@ Re-run it with `python src/evaluate.py --report docs/accuracy-report.md`.
 - [x] Claude API integration: built and tested with a fake client (no cost); not yet run with a real API key
 - [x] Human approval step: Streamlit screen, approve / edit / reject per role, 2-hour holds
 - [x] Accuracy test on unseen messages: mock brain 60% intent (KPI not met), report in `docs/`
-- [ ] KPI dashboard
+- [x] KPI dashboard: Streamlit page with the business analysis KPIs, charts and complaints list
