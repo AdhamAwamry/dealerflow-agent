@@ -49,11 +49,14 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 copy .env.example .env
+python src/database.py                 # build the database with the sample data
+python -m unittest discover tests -v   # run the automatic tests
 ```
 
 ## Status
 - [x] Project setup (folders, virtual environment, Git)
 - [x] Sample data: 30 fake messages (English, Arabic, Franco, mixed) with answer key + 480 slots ([data/](data/README.md))
+- [x] Database: SQLite with messages, leads, slots, bookings, action log; double-booking blocked by the database ([design](docs/database.md))
 - [x] Business analysis (AS-IS / TO-BE, use cases, requirements, KPIs)
 - [ ] Agent (mock mode)
 - [ ] Claude API integration

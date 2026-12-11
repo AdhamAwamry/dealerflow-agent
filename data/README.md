@@ -40,6 +40,7 @@ python src/generate_slots.py
 
 ## Database
 
-The SQLite database file (`*.db`) will be created here in step 4. It is **not** saved in Git (see `.gitignore`).
+`dealerflow.db` is created here by `python src/database.py` (design: [docs/database.md](../docs/database.md)).
+It is **not** saved in Git (see `.gitignore`).
 
 > Tip: both CSV files are saved as UTF-8 with BOM, so Excel shows the Arabic text correctly.
