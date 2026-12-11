@@ -5,6 +5,4 @@
 # The agent itself (mock mode) uses only Python's built-in libraries.
 
 streamlit==1.68.0   # step 6: approval web page (step 9: KPI dashboard)
-
-# Later:
-#   anthropic      (roadmap step 7: real Claude API)
+anthropic==2.20.0   # step 7: real Claude API (USE_MOCK=false)

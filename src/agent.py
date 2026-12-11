@@ -16,7 +16,7 @@ Run from the project folder (with .venv active):
 
 Setting USE_MOCK (in .env or as environment variable):
     true  -> rule-based mock brain (default, no API key needed)
-    false -> real Claude API (comes in roadmap step 7)
+    false -> real Claude API (claude_brain.py, needs ANTHROPIC_API_KEY in .env)
 """
 
 import json
@@ -52,12 +52,24 @@ def use_mock():
     return value.lower() != "false"
 
 
+def get_api_key():
+    """The Anthropic API key from the environment or the .env file (never from the code)."""
+    return os.environ.get("ANTHROPIC_API_KEY") or read_env_file().get("ANTHROPIC_API_KEY") or None
+
+
 def get_brain():
     """Choose the brain. Both brains return the same dictionary (see mock_brain.py)."""
     if use_mock():
         return mock_brain.analyze
-    raise NotImplementedError(
-        "The real Claude API comes in roadmap step 7. For now set USE_MOCK=true in .env")
+
+    api_key = get_api_key()
+    if not api_key:
+        raise RuntimeError(
+            "USE_MOCK=false but no API key found. Add a line ANTHROPIC_API_KEY=... "
+            "to your .env file (or set USE_MOCK=true to use the mock brain).")
+    import anthropic      # only needed in real mode
+    import claude_brain
+    return claude_brain.ClaudeBrain(anthropic.Anthropic(api_key=api_key)).analyze
 
 
 # ============================================================
@@ -372,7 +384,12 @@ def main():
         database.build_database().close()
 
     conn = database.get_connection()
-    summaries = process_new_messages(conn)
+    try:
+        brain = get_brain()
+    except RuntimeError as error:
+        print(f"Cannot start: {error}")
+        return
+    summaries = process_new_messages(conn, brain=brain)
     if not summaries:
         print("No new messages. To start again: python src/database.py")
         return
