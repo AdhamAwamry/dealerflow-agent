@@ -1,0 +1,79 @@
+// DealerFlow AI — UML Use Case Diagram (source file)
+// Render: dot -Tsvg use-case.dot -o use-case.svg
+digraph UseCase {
+  rankdir=LR;
+  newrank=true;
+  nodesep=0.35;
+  ranksep=0.9;
+  fontname="Helvetica";
+  node [fontname="Helvetica", fontsize=12];
+  edge [fontname="Helvetica", fontsize=10, arrowhead=none, color="#555555"];
+  label="DealerFlow AI — Use Case Diagram";
+  labelloc=t;
+  fontsize=18;
+
+  // ---------- Primary actors (left) ----------
+  node [shape=box, style="rounded,filled", fillcolor="#E8F0FE", color="#3366CC"];
+  Customer  [label="«actor»\nCustomer"];
+
+  // ---------- Staff actors (right) ----------
+  SalesRep   [label="«actor»\nSales Representative"];
+  Advisor    [label="«actor»\nService Advisor"];
+  CS         [label="«actor»\nCustomer Service"];
+  Manager    [label="«actor»\nBranch Manager"];
+
+  // ---------- Secondary actor (external system) ----------
+  ClaudeAPI  [label="«system»\nClaude API (LLM)", fillcolor="#F3F3F3", color="#888888"];
+
+  // ---------- System boundary ----------
+  subgraph cluster_system {
+    label="DealerFlow AI System";
+    fontsize=14;
+    style="rounded";
+    color="#333333";
+    node [shape=ellipse, style=filled, fillcolor="#FFF7E0", color="#CC9900"];
+
+    UC1  [label="UC-01\nSend Inquiry Message"];
+    UC2  [label="UC-02\nProcess Message"];
+    UC3  [label="UC-03\nClassify Intent"];
+    UC4  [label="UC-04\nExtract Customer Details"];
+    UC5  [label="UC-05\nRequest Test Drive"];
+    UC6  [label="UC-06\nBook Service Appointment"];
+    UC7  [label="UC-07\nCheck Available Slots"];
+    UC8  [label="UC-08\nDraft Reply"];
+    UC9  [label="UC-09\nApprove / Edit Reply"];
+    UC10 [label="UC-10\nEscalate Complaint"];
+    UC11 [label="UC-11\nHandle Complaint"];
+    UC12 [label="UC-12\nView KPI Dashboard"];
+    UC13 [label="UC-13\nManage Slots"];
+  }
+
+  // ---------- Actor associations ----------
+  Customer -> UC1;
+  Customer -> UC5;
+  Customer -> UC6;
+
+  UC9  -> SalesRep [dir=back, arrowtail=none];
+  UC9  -> Advisor;
+  UC13 -> Advisor;
+  UC11 -> CS;
+  UC12 -> Manager;
+  UC2  -> ClaudeAPI;
+
+  // ---------- layout hints (do not change meaning) ----------
+  { rank=min; Customer; }
+  { rank=max; SalesRep; Advisor; CS; Manager; ClaudeAPI; }
+  { rank=same; UC3; UC4; UC8; UC9; UC11; UC12; UC13; }
+  { rank=same; UC1; UC5; UC6; UC10; }
+
+  // ---------- include / extend ----------
+  edge [style=dashed, arrowhead=vee, color="#996600"];
+  UC1 -> UC2  [label="«include»"];
+  UC2 -> UC3  [label="«include»"];
+  UC2 -> UC4  [label="«include»"];
+  UC2 -> UC8  [label="«include»"];
+  UC5 -> UC7  [label="«include»"];
+  UC6 -> UC7  [label="«include»"];
+  UC10 -> UC2 [label="«extend»\n(if complaint)"];
+  UC10 -> CS [style=solid, arrowhead=none, color="#555555", label=""];
+}

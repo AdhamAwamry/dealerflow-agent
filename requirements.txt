@@ -1,0 +1,9 @@
+# Python packages this project needs.
+# Install them (with the virtual environment active) using:
+#   pip install -r requirements.txt
+#
+# Empty for now: mock mode uses only Python's built-in libraries.
+# We will add packages here when we need them, for example:
+#   anthropic      (roadmap step 7: real Claude API)
+#   python-dotenv  (read settings from the .env file)
+#   streamlit      (roadmap step 9: dashboard)

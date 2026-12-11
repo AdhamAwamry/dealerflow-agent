@@ -1,0 +1,46 @@
+# CLAUDE.md — DealerFlow AI
+
+This file gives Claude Code the context of this project. Read it before every task.
+
+## About the developer
+- Adham: MIS graduate, aiming for Business Analyst / Digital Transformation / BI roles.
+- Beginner in programming (no computer science background). Learning Claude Code.
+- English is intermediate: explain in **simple English, step by step**, like teaching a beginner.
+- Before writing code, explain **what** you will do and **why** in 2–4 short sentences.
+- After writing code, explain how to run it and what each main part does.
+- Build in **small steps**. One feature at a time. Test each step before the next.
+- Correct my mistakes honestly. Do not just agree with me.
+
+## What this project is
+DealerFlow AI is a portfolio project: an AI agent for a car dealership.
+It reads customer messages, understands the intent (sales inquiry, test drive, service booking, complaint), extracts details, checks available slots, drafts a reply, and saves everything in a database. A human approves replies before they are sent (human-in-the-loop). A dashboard shows KPIs.
+
+Full business analysis: `docs/business-analysis.md` (problem, stakeholders, AS-IS / TO-BE, use case model, requirements FR-01..FR-10, KPIs, scope).
+Use case diagram: `docs/diagrams/use-case.svg` (source: `use-case.dot`, render with Graphviz `dot`).
+
+## Tech plan (version 1)
+- Language: Python 3.13 on Windows
+- Database: SQLite (one file, no server)
+- AI: Claude API via the official `anthropic` Python package
+- **Mock mode first:** build the agent with a simple rule-based "fake brain" so everything works without an API key. Add the real Claude API later, behind a setting (`USE_MOCK=true/false`).
+- UI / dashboard: decide later (Streamlit is a likely choice; Power BI can read the SQLite data)
+- Test data: realistic **fake** customer messages in English, Egyptian Arabic, and mixed. No real customer data.
+
+## Rules
+- Never commit secrets. API keys go in a `.env` file, which is in `.gitignore`.
+- Keep the code simple and well commented. Prefer clarity over clever code.
+- Link code to the requirements: mention the FR or UC ID in comments where it helps (for example `# FR-02: classify intent`).
+- Make a small Git commit after each working step, with a clear message.
+- Update `README.md` when a feature is added.
+
+## Roadmap
+1. ✅ Business analysis + use case model
+2. ⬜ Project setup: folder structure, virtual environment, Git, first commit, push to GitHub
+3. ⬜ Sample data: ~30 fake customer messages + slots table
+4. ⬜ Database: leads, bookings, messages, action log
+5. ⬜ Agent v1 (mock mode): classify → extract → check slots → draft reply → save
+6. ⬜ Human approval step
+7. ⬜ Real Claude API (tool use) replacing mock mode
+8. ⬜ Test accuracy against labeled messages (KPI: > 90% correct intent)
+9. ⬜ KPI dashboard
+10. ⬜ README, demo video, resume bullet
