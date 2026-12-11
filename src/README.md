@@ -9,6 +9,7 @@ The Python code of the DealerFlow AI agent.
 | `mock_brain.py` | rule-based "fake AI": finds intent, car, date, time, name, phone (step 5a) | used by `agent.py` |
 | `agent.py` | the agent: analyze → lead → slots → draft reply → save (step 5b) | `python src/agent.py` |
 | `claude_brain.py` | real AI brain: Claude with structured outputs, same fields as the mock (step 7) | used by `agent.py` when `USE_MOCK=false` |
+| `evaluate.py` | accuracy test: brain vs answer key, confusion matrix, Markdown report (step 8) | `python src/evaluate.py --report docs/accuracy-report.md` |
 | `approval.py` | approval rules: approve / edit / reject, expire 2-hour holds (step 6a) | used by `approval_app.py` |
 | `approval_app.py` | approval web page for staff (step 6b) | `streamlit run src/approval_app.py` |
 

@@ -41,6 +41,6 @@ Use case diagram: `docs/diagrams/use-case.svg` (source: `use-case.dot`, render w
 5. ✅ Agent v1 (mock mode): classify → extract → check slots → draft reply → save (`src/mock_brain.py` + `src/agent.py`; 46 tests pass. Mock rules were tuned on the 30 sample messages, so step 8 must use NEW unseen messages)
 6. ✅ Human approval step (`src/approval.py` rules + `src/approval_app.py` Streamlit page; run `streamlit run src/approval_app.py`; 60 tests pass)
 7. 🟡 Real Claude API replacing mock mode: BUILT (`src/claude_brain.py`, structured outputs instead of tool use: Claude only understands, Python decides bookings; 12 tests with a fake client). NOT yet run live: Adham chose not to pay for API credit now (personal learning project). Do not ask for a key again unless he brings it up.
-8. ⬜ Test accuracy against labeled messages (KPI: > 90% correct intent)
+8. ✅ Test accuracy against labeled messages (KPI: > 90% correct intent). `src/evaluate.py`, unseen test set `data/test_messages.csv` (40). Result: mock brain 60% intent on the test set (FAIL), details 98–100%. Do NOT tune the mock rules on the test set; any rule change needs a new, fresh test set. Claude brain not measured (no API key).
 9. ⬜ KPI dashboard
 10. ⬜ README, demo video, resume bullet

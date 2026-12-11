@@ -98,6 +98,21 @@ Claude only *understands* the message: booking decisions stay in tested Python c
 separate from a Claude.ai subscription), put it in `.env` as `ANTHROPIC_API_KEY=sk-ant-...` and set `USE_MOCK=false`.
 Never commit `.env` (it is in `.gitignore`).
 
+## Accuracy (KPI: > 90% correct intent)
+Measured on **40 unseen test messages** (`data/test_messages.csv`, committed before the first evaluation).
+The 30 sample messages are only a tuning set: the mock rules were written on them, so their 100% is not a real score.
+
+| Brain | Test set intent accuracy | KPI | Details extraction (brand, model, date, time, name, phone) |
+|---|---|---|---|
+| Mock (keyword rules) | **60%** (24/40) | ❌ FAIL | 98–100% |
+| Claude | not measured yet (needs an API key) | – | – |
+
+What the test showed: when a customer uses words the rules don't know ("بكام", "try the Stelvio", "بتسخن"),
+the mock brain falls back to *other*. It missed **4 of 7 complaints**, which is the highest business risk.
+Details (car, date, phone) are extracted very well once the intent is right.
+Full report with the confusion matrix: [docs/accuracy-report.md](docs/accuracy-report.md).
+Re-run it with `python src/evaluate.py --report docs/accuracy-report.md`.
+
 ## Status
 - [x] Project setup (folders, virtual environment, Git)
 - [x] Sample data: 30 fake messages (English, Arabic, Franco, mixed) with answer key + 480 slots ([data/](data/README.md))
@@ -106,4 +121,5 @@ Never commit `.env` (it is in `.gitignore`).
 - [x] Agent (mock mode): classify → extract → check slots → draft reply → save, 46 automatic tests
 - [x] Claude API integration: built and tested with a fake client (no cost); not yet run with a real API key
 - [x] Human approval step: Streamlit screen, approve / edit / reject per role, 2-hour holds
+- [x] Accuracy test on unseen messages: mock brain 60% intent (KPI not met), report in `docs/`
 - [ ] KPI dashboard

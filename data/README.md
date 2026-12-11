@@ -25,6 +25,12 @@ The `expected_*` columns are the answer key for roadmap step 8 (KPI: > 90% corre
 Edge cases on purpose: missing details (M11, M12), two intents (M19), two models (M17),
 Arabic digits in a phone number (M24), spam (M29), and a fully booked day (M08 → UC-05 flow 4a).
 
+## test_messages.csv — 40 unseen messages for the accuracy KPI (step 8)
+
+Same columns as `messages.csv`. Received on **Monday 2026-12-14**. Written and committed to Git
+**before** the first evaluation, and the mock rules were not changed for them, so the score is honest.
+Intents: sales 9, test drive 8, service 10, complaint 7, other 6.
+
 ## slots.csv — test-drive and service slots (FR-04)
 
 Created by `src/generate_slots.py` (do not edit by hand, change the script and run it again):
