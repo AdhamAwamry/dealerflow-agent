@@ -38,7 +38,7 @@ Use case diagram: `docs/diagrams/use-case.svg` (source: `use-case.dot`, render w
 2. ✅ Project setup: folder structure, virtual environment, Git, first commit, push to GitHub (https://github.com/AdhamAwamry/dealerflow-agent)
 3. ✅ Sample data: ~30 fake customer messages + slots table (`data/messages.csv`, `data/slots.csv` from `src/generate_slots.py`; brands: Mercedes, Lynk & Co, Jeep, Alfa Romeo; "today" = 2026-12-11)
 4. ✅ Database: leads, bookings, messages, action log (+ slots table). `src/database.py`, design in `docs/database.md`, tests: `python -m unittest discover tests -v`
-5. ⬜ Agent v1 (mock mode): classify → extract → check slots → draft reply → save
+5. ✅ Agent v1 (mock mode): classify → extract → check slots → draft reply → save (`src/mock_brain.py` + `src/agent.py`; 46 tests pass. Mock rules were tuned on the 30 sample messages, so step 8 must use NEW unseen messages)
 6. ⬜ Human approval step
 7. ⬜ Real Claude API (tool use) replacing mock mode
 8. ⬜ Test accuracy against labeled messages (KPI: > 90% correct intent)

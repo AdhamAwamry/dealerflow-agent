@@ -1,7 +1,14 @@
 # src/
 
-The Python code of the DealerFlow AI agent (roadmap steps 4–7):
+The Python code of the DealerFlow AI agent.
 
-- database setup (leads, bookings, messages, action log)
-- the agent: classify → extract → check slots → draft reply → save
-- mock mode ("fake brain") first, real Claude API later (`USE_MOCK` setting)
+| File | What it does | Run it |
+|---|---|---|
+| `generate_slots.py` | builds `data/slots.csv` (step 3) | `python src/generate_slots.py` |
+| `database.py` | creates the SQLite database and loads the sample data (step 4) | `python src/database.py` |
+| `mock_brain.py` | rule-based "fake AI": finds intent, car, date, time, name, phone (step 5a) | used by `agent.py` |
+| `agent.py` | the agent: analyze → lead → slots → draft reply → save (step 5b) | `python src/agent.py` |
+
+The brain is chosen with the `USE_MOCK` setting in `.env`:
+`true` = `mock_brain.py` (now), `false` = real Claude API (roadmap step 7).
+Both brains return the same dictionary, so `agent.py` does not change.
