@@ -1,0 +1,41 @@
+﻿message_id,received_at,channel,language,text,expected_intent,expected_brand,expected_model,expected_date,expected_time,expected_name,expected_phone,notes
+T01,2026-12-14 09:02,whatsapp,en,"How much does the Alfa Romeo Giulia cost with all the extras?",sales_inquiry,Alfa Romeo,Giulia,,,,,
+T02,2026-12-14 09:10,whatsapp,ar,"بكام الجيب رانجلر موديل السنة دي؟",sales_inquiry,Jeep,Wrangler,,,,,"""بكام"" = how much"
+T03,2026-12-14 09:15,facebook,franco,"kam se3r el GLA w fe ta2seet 3ala 5 sneen?",sales_inquiry,Mercedes,GLA,,,,,installments over 5 years
+T04,2026-12-14 09:22,instagram,en,"Is the Lynk & Co 01 available in white?",sales_inquiry,Lynk & Co,01,,,,,
+T05,2026-12-14 09:30,website,en,"Do you accept trade-ins? I have a 2019 Corolla and I'm interested in the Tonale.",sales_inquiry,Alfa Romeo,Tonale,,,,,trade-in question
+T06,2026-12-14 09:41,whatsapp,mixed,"ممكن تبعتلي الـ catalogue بتاع الـ Stelvio؟",sales_inquiry,Alfa Romeo,Stelvio,,,,,asks for the brochure
+T07,2026-12-14 09:55,facebook,ar,"إيه أرخص عربية مرسيدس عندكم؟",sales_inquiry,Mercedes,,,,,,cheapest Mercedes
+T08,2026-12-14 10:03,whatsapp,franco,"el E-Class el gedida nazla emta masr?",sales_inquiry,Mercedes,E-Class,,,,,asks when the new model arrives in Egypt
+T09,2026-12-14 10:12,website,en,"I'd like to try the Stelvio this weekend before deciding.",test_drive,Alfa Romeo,Stelvio,,,,,"""this weekend"" is not one clear day"
+T10,2026-12-14 10:20,whatsapp,ar,"عايز أسوق الجوليا قبل ما أشتريها، ينفع يوم الخميس؟",test_drive,Alfa Romeo,Giulia,2026-12-17,,,,"""أسوق"" = drive"
+T11,2026-12-14 10:31,whatsapp,en,"Can I book a test drive of the Compass for tomorrow at 5? My name is Nour Hassan, 01000000211",test_drive,Jeep,Compass,2026-12-15,17:00,Nour Hassan,01000000211,
+T12,2026-12-14 10:45,instagram,franco,"momken agarab el Wrangler yom el sabt?",test_drive,Jeep,Wrangler,2026-12-19,,,,
+T13,2026-12-14 11:00,website,en,"Test drive request: Mercedes GLC, Wednesday morning. Contact: +201000000213",test_drive,Mercedes,GLC,2026-12-16,morning,,01000000213,phone with country code
+T14,2026-12-14 11:12,facebook,ar,"عايزة أجرب لينك اند كو ٠١ بكرة الصبح",test_drive,Lynk & Co,01,2026-12-15,morning,,,model number in Arabic digits
+T15,2026-12-14 11:25,whatsapp,mixed,"Hi, عايز test drive للـ C-Class، أنا فاضي الحد بعد الضهر",test_drive,Mercedes,C-Class,2026-12-20,afternoon,,,
+T16,2026-12-14 11:40,website,en,"Hello, my husband wants to test the Tonale. Is Thursday at 2pm possible?",test_drive,Alfa Romeo,Tonale,2026-12-17,14:00,,,"""test the Tonale"" without the word drive"
+T17,2026-12-14 11:52,whatsapp,en,"My Grand Cherokee needs its 40,000 km check, can I come Thursday?",service_booking,Jeep,Grand Cherokee,2026-12-17,,,,"""check"" instead of ""service"""
+T18,2026-12-14 12:05,whatsapp,ar,"العربية الكومباس بتسخن ومحتاج حد يشوفها",service_booking,Jeep,Compass,,,,,"overheating, needs a repair"
+T19,2026-12-14 12:15,facebook,franco,"3ayez a7gez ma3ad seyana lel Tonale yom el arba3 el sa3a 10",service_booking,Alfa Romeo,Tonale,2026-12-16,10:00,,,
+T20,2026-12-14 12:30,website,en,"Please schedule an oil change for my GLC on Saturday morning. Rania Adel, 01000000220",service_booking,Mercedes,GLC,2026-12-19,morning,Rania Adel,01000000220,
+T21,2026-12-14 12:42,whatsapp,mixed,"محتاج appointment للـ maintenance بتاعة الـ Lynk & Co 05 يوم الحد",service_booking,Lynk & Co,05,2026-12-20,,,,
+T22,2026-12-14 12:55,instagram,en,"There's a warning light on the dashboard of my Giulia. When can you check it?",service_booking,Alfa Romeo,Giulia,,,,,warning light
+T23,2026-12-14 13:08,whatsapp,ar,"عايز أغير زيت العربية المرسيدس بكرة",service_booking,Mercedes,,2026-12-15,,,,"""أغير زيت"" = change the oil"
+T24,2026-12-14 13:20,facebook,franco,"el farameel bta3t el Wrangler bt3mel sot, momken a7gez el khamis?",service_booking,Jeep,Wrangler,2026-12-17,,,,brake noise
+T25,2026-12-14 13:35,website,en,"Book my Jeep Compass for its annual service next Monday, please.",service_booking,Jeep,Compass,2026-12-21,,,,received on a Monday: next Monday = 7 days later
+T26,2026-12-14 13:50,whatsapp,en,"I've been waiting 3 weeks for a spare part for my E-Class. This is ridiculous!",complaint,Mercedes,E-Class,,,,,
+T27,2026-12-14 14:02,facebook,ar,"عايز أكلم المدير، خدمة العملاء عندكم زفت ومحدش فاهم حاجة",complaint,,,,,,,wants to speak to the manager
+T28,2026-12-14 14:15,whatsapp,franco,"ana mestany men 10 ayam w mafish 7ad byrod 3alaya",complaint,,,,,,,"waiting 10 days, nobody replies"
+T29,2026-12-14 14:30,website,en,"The service center scratched my Stelvio during the oil change. I want this fixed and an apology.",complaint,Alfa Romeo,Stelvio,,,,,"mentions service + oil change, but it is a complaint"
+T30,2026-12-14 14:45,instagram,ar,"أسوأ تجربة شراء في حياتي، العربية اتسلمت متأخرة شهر",complaint,,,,,,,late delivery
+T31,2026-12-14 15:00,whatsapp,mixed,"I'm very disappointed، الـ GLC بتاعتي لسه فيها نفس المشكلة بعد الصيانة",complaint,Mercedes,GLC,,,,,
+T32,2026-12-14 15:12,facebook,en,"You charged me for parts you didn't replace. Unacceptable.",complaint,,,,,,,
+T33,2026-12-14 15:25,whatsapp,en,"Thanks a lot, see you tomorrow!",other,,,,,,,thank-you note; no new request
+T34,2026-12-14 15:40,instagram,franco,"el far3 el gedid fe el tagamo3 fata7?",other,,,,,,,is the new branch open
+T35,2026-12-14 15:55,facebook,ar,"ممكن رقم الواتساب بتاع قسم قطع الغيار؟",other,,,,,,,asks for the spare parts phone number
+T36,2026-12-14 16:05,website,en,"Do you have any job openings for mechanics?",other,,,,,,,job question
+T37,2026-12-14 16:20,whatsapp,en,"👍",other,,,,,,,emoji only
+T38,2026-12-14 16:35,whatsapp,franco,"salam 3aleko",other,,,,,,,greeting only
+T39,2026-12-14 16:50,facebook,en,"Hi, what's the price of the Compass, and can I also test drive it on Sunday?",sales_inquiry,Jeep,Compass,2026-12-20,,,,"two intents: price first, then test drive"
+T40,2026-12-14 17:05,whatsapp,ar,"عايز أحجز صيانة للجيب وكمان أعرف سعر الجراند شيروكي",service_booking,Jeep,Grand Cherokee,,,,,"two intents: service first, then price"
