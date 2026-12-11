@@ -1,4 +1,4 @@
-# DealerFlow AI 🚗🤖
+# DealerFlow AI 
 
 An AI agent that helps a car dealership answer customer messages faster: it understands what the customer wants, checks available slots, drafts a reply, and saves every lead. A human approves replies before they are sent.
 
