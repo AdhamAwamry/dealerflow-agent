@@ -23,8 +23,8 @@ dealerflow-ai/
 
 ## Getting started (Windows)
 ```powershell
-git clone https://github.com/<your-username>/dealerflow-ai.git
-cd dealerflow-ai
+git clone https://github.com/AdhamAwamry/dealerflow-agent.git
+cd dealerflow-agent
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
