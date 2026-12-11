@@ -1,0 +1,31 @@
+﻿message_id,received_at,channel,language,text,expected_intent,expected_brand,expected_model,expected_date,expected_time,expected_name,expected_phone,notes
+M01,2026-12-11 09:05,whatsapp,en,"Hi, how much is the Mercedes GLC 2026 and is it available now?",sales_inquiry,Mercedes,GLC,,,,,
+M02,2026-12-11 09:20,whatsapp,franco,"3ayez a3mel test drive lel Jeep Compass yom el sabt el sob7, ana Karim 01000000102",test_drive,Jeep,Compass,2026-12-12,morning,Karim,01000000102,"""yom el sabt"" = Saturday"
+M03,2026-12-11 09:41,facebook,ar,"السلام عليكم، عايز أعرف سعر ألفا روميو تونالي وفيه تقسيط ولا لأ؟",sales_inquiry,Alfa Romeo,Tonale,,,,,asks about installments
+M04,2026-12-11 10:02,website,en,"I'd like to book a service for my Jeep Grand Cherokee, 20,000 km service. Next Tuesday if possible. Name: Mona Adel, 01000000104",service_booking,Jeep,Grand Cherokee,2026-12-15,,Mona Adel,01000000104,
+M05,2026-12-11 10:15,whatsapp,ar,"عربيتي المرسيدس C200 خرجت من الصيانة امبارح والتكييف لسه مش شغال، دي تالت مرة! ومحدش بيرد عليا",complaint,Mercedes,C-Class,,,,,"C200 is a C-Class version; angry customer, repeat problem"
+M06,2026-12-11 10:30,instagram,franco,"momken a3rf el as3ar bta3t Lynk & Co 01?",sales_inquiry,Lynk & Co,01,,,,,
+M07,2026-12-11 10:48,whatsapp,mixed,"Hi, 3ayez book service lel Stelvio bta3ty, oil change, yom el itnein el sa3a 11",service_booking,Alfa Romeo,Stelvio,2026-12-14,11:00,,,"""yom el itnein"" = Monday"
+M08,2026-12-11 11:03,website,en,"Can I test drive the Mercedes C-Class this Saturday at 12? - Youssef Hamdy, 01000000108",test_drive,Mercedes,C-Class,2026-12-12,12:00,Youssef Hamdy,01000000108,"C-Class is fully booked on 2026-12-12 -> agent should suggest 2 nearest free slots (UC-05 flow 4a)"
+M09,2026-12-11 11:20,facebook,ar,"انا حاجز عربية لينك اند كو 05 من شهرين ولحد دلوقتي مستلمتهاش ومحدش بيرد على التليفون",complaint,Lynk & Co,05,,,,,delivery delay
+M10,2026-12-11 11:35,instagram,en,"Do you have the Wrangler Rubicon in green?",sales_inquiry,Jeep,Wrangler,,,,,
+M11,2026-12-11 11:50,whatsapp,franco,"ana 3ayez a7gez test drive",test_drive,,,,,,,"missing car and day -> ask a clarifying question (UC-05 flow 3a)"
+M12,2026-12-11 12:04,whatsapp,ar,"عايز أحجز صيانة لعربيتي",service_booking,,,,,,,"missing car and day -> ask a clarifying question"
+M13,2026-12-11 12:10,facebook,en,"Hello",other,,,,,,,greeting only -> unclear
+M14,2026-12-11 12:22,instagram,franco,"el showroom bta3ko fein w bey2fel emta?",other,,,,,,,asks for location and opening hours
+M15,2026-12-11 12:40,whatsapp,mixed,"عايز اعمل test drive للـ Giulia يوم الحد بعد الضهر، اسمي سارة 01000000115",test_drive,Alfa Romeo,Giulia,2026-12-13,afternoon,سارة,01000000115,"""يوم الحد"" = Sunday"
+M16,2026-12-11 13:05,website,en,"I was charged twice for my last service on the E-Class. Please call me back ASAP. Hany Mourad 01000000116",complaint,Mercedes,E-Class,,,Hany Mourad,01000000116,billing problem
+M17,2026-12-11 13:18,facebook,ar,"إيه الفرق بين جيب كومباس وجراند شيروكي؟ وأنهي أوفر في البنزين؟",sales_inquiry,Jeep,Compass; Grand Cherokee,,,,,compares two models
+M18,2026-12-11 13:30,whatsapp,franco,"el 3arabeya el GLC betdy sot gharib fe el farameel, 3ayez a7gezlaha ma3ad bokra",service_booking,Mercedes,GLC,2026-12-12,,,,"""bokra"" = tomorrow; brake noise (not a complaint about the dealer)"
+M19,2026-12-11 13:52,website,en,"I want to book service for my Compass on Wednesday and also test drive the new Wrangler the same day.",service_booking,Jeep,Compass,2026-12-16,,,,"two intents: service (Compass) + test drive (Wrangler); first intent is the label"
+M20,2026-12-11 14:10,facebook,ar,"الموظف في الفرع كلمني بطريقة وحشة جدا لما سألت على سعر الصيانة",complaint,,,,,,,staff behaviour; no car mentioned
+M21,2026-12-11 14:25,instagram,en,"What's the price of the Alfa Romeo Stelvio Veloce and is there a 0% installment offer?",sales_inquiry,Alfa Romeo,Stelvio,,,,,
+M22,2026-12-11 14:40,whatsapp,franco,"law sama7t 3ayez test drive lel Lynk & Co 01 yom el khamis el sa3a 4",test_drive,Lynk & Co,01,2026-12-17,16:00,,,"""yom el khamis"" = Thursday; ""4"" = 4 pm"
+M23,2026-12-11 15:00,facebook,en,"Are you hiring sales staff?",other,,,,,,,job question
+M24,2026-12-11 15:12,whatsapp,ar,"ممكن أجرب مرسيدس GLC يوم الأربع الساعة ٢ الضهر؟ معاكم أحمد سمير ٠١٠٠٠٠٠٠١٢٤",test_drive,Mercedes,GLC,2026-12-16,14:00,أحمد سمير,01000000124,phone written in Arabic digits -> convert to 0-9
+M25,2026-12-11 15:30,whatsapp,mixed,"Hi, محتاج أغير الكاوتش والفرامل للـ Tonale، ينفع السبت؟",service_booking,Alfa Romeo,Tonale,2026-12-12,,,,tyres and brakes
+M26,2026-12-11 15:45,instagram,franco,"fe 3ard 3ala el C-Class el shahr da?",sales_inquiry,Mercedes,C-Class,,,,,asks about offers this month
+M27,2026-12-11 16:02,website,en,"Your app says my Jeep is ready but when I came to pick it up they said it's not. Wasted 2 hours. Very disappointed.",complaint,Jeep,,,,,,
+M28,2026-12-11 16:20,facebook,ar,"عندكم عربيات مستعملة؟",sales_inquiry,,,,,,,asks about used cars
+M29,2026-12-11 16:33,whatsapp,franco,"Mabrook! Kasabt 10000 geneh, edghat 3al link",other,,,,,,,spam -> must not get a sales reply
+M30,2026-12-11 16:50,website,en,"Need to book the 10,000 km service for my Lynk & Co 05, any time Sunday morning. Omar Fathy 01000000130",service_booking,Lynk & Co,05,2026-12-13,morning,Omar Fathy,01000000130,

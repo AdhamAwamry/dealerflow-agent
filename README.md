@@ -53,6 +53,7 @@ copy .env.example .env
 
 ## Status
 - [x] Project setup (folders, virtual environment, Git)
+- [x] Sample data: 30 fake messages (English, Arabic, Franco, mixed) with answer key + 480 slots ([data/](data/README.md))
 - [x] Business analysis (AS-IS / TO-BE, use cases, requirements, KPIs)
 - [ ] Agent (mock mode)
 - [ ] Claude API integration

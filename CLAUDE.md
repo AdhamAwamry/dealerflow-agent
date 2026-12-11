@@ -36,7 +36,7 @@ Use case diagram: `docs/diagrams/use-case.svg` (source: `use-case.dot`, render w
 ## Roadmap
 1. ✅ Business analysis + use case model
 2. ✅ Project setup: folder structure, virtual environment, Git, first commit, push to GitHub (https://github.com/AdhamAwamry/dealerflow-agent)
-3. ⬜ Sample data: ~30 fake customer messages + slots table
+3. ✅ Sample data: ~30 fake customer messages + slots table (`data/messages.csv`, `data/slots.csv` from `src/generate_slots.py`; brands: Mercedes, Lynk & Co, Jeep, Alfa Romeo; "today" = 2026-12-11)
 4. ⬜ Database: leads, bookings, messages, action log
 5. ⬜ Agent v1 (mock mode): classify → extract → check slots → draft reply → save
 6. ⬜ Human approval step

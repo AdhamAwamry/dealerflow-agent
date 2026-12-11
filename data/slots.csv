@@ -1,0 +1,481 @@
+﻿slot_id,slot_type,brand,car_model,date,start_time,end_time,status
+S001,test_drive,Mercedes,C-Class,2026-12-12,10:00,11:00,booked
+S002,test_drive,Mercedes,C-Class,2026-12-12,12:00,13:00,booked
+S003,test_drive,Mercedes,C-Class,2026-12-12,14:00,15:00,booked
+S004,test_drive,Mercedes,C-Class,2026-12-12,16:00,17:00,booked
+S005,test_drive,Mercedes,GLC,2026-12-12,10:00,11:00,free
+S006,test_drive,Mercedes,GLC,2026-12-12,12:00,13:00,booked
+S007,test_drive,Mercedes,GLC,2026-12-12,14:00,15:00,booked
+S008,test_drive,Mercedes,GLC,2026-12-12,16:00,17:00,booked
+S009,test_drive,Lynk & Co,01,2026-12-12,10:00,11:00,free
+S010,test_drive,Lynk & Co,01,2026-12-12,12:00,13:00,free
+S011,test_drive,Lynk & Co,01,2026-12-12,14:00,15:00,free
+S012,test_drive,Lynk & Co,01,2026-12-12,16:00,17:00,booked
+S013,test_drive,Jeep,Compass,2026-12-12,10:00,11:00,free
+S014,test_drive,Jeep,Compass,2026-12-12,12:00,13:00,booked
+S015,test_drive,Jeep,Compass,2026-12-12,14:00,15:00,booked
+S016,test_drive,Jeep,Compass,2026-12-12,16:00,17:00,free
+S017,test_drive,Jeep,Wrangler,2026-12-12,10:00,11:00,booked
+S018,test_drive,Jeep,Wrangler,2026-12-12,12:00,13:00,booked
+S019,test_drive,Jeep,Wrangler,2026-12-12,14:00,15:00,free
+S020,test_drive,Jeep,Wrangler,2026-12-12,16:00,17:00,free
+S021,test_drive,Alfa Romeo,Giulia,2026-12-12,10:00,11:00,booked
+S022,test_drive,Alfa Romeo,Giulia,2026-12-12,12:00,13:00,free
+S023,test_drive,Alfa Romeo,Giulia,2026-12-12,14:00,15:00,free
+S024,test_drive,Alfa Romeo,Giulia,2026-12-12,16:00,17:00,booked
+S025,test_drive,Alfa Romeo,Tonale,2026-12-12,10:00,11:00,free
+S026,test_drive,Alfa Romeo,Tonale,2026-12-12,12:00,13:00,free
+S027,test_drive,Alfa Romeo,Tonale,2026-12-12,14:00,15:00,free
+S028,test_drive,Alfa Romeo,Tonale,2026-12-12,16:00,17:00,booked
+S029,service,Mercedes,,2026-12-12,09:00,11:00,free
+S030,service,Mercedes,,2026-12-12,11:00,13:00,free
+S031,service,Mercedes,,2026-12-12,13:00,15:00,booked
+S032,service,Lynk & Co,,2026-12-12,09:00,11:00,booked
+S033,service,Lynk & Co,,2026-12-12,11:00,13:00,free
+S034,service,Lynk & Co,,2026-12-12,13:00,15:00,free
+S035,service,Jeep,,2026-12-12,09:00,11:00,free
+S036,service,Jeep,,2026-12-12,11:00,13:00,free
+S037,service,Jeep,,2026-12-12,13:00,15:00,free
+S038,service,Alfa Romeo,,2026-12-12,09:00,11:00,free
+S039,service,Alfa Romeo,,2026-12-12,11:00,13:00,free
+S040,service,Alfa Romeo,,2026-12-12,13:00,15:00,free
+S041,test_drive,Mercedes,C-Class,2026-12-13,10:00,11:00,free
+S042,test_drive,Mercedes,C-Class,2026-12-13,12:00,13:00,free
+S043,test_drive,Mercedes,C-Class,2026-12-13,14:00,15:00,free
+S044,test_drive,Mercedes,C-Class,2026-12-13,16:00,17:00,free
+S045,test_drive,Mercedes,GLC,2026-12-13,10:00,11:00,free
+S046,test_drive,Mercedes,GLC,2026-12-13,12:00,13:00,booked
+S047,test_drive,Mercedes,GLC,2026-12-13,14:00,15:00,booked
+S048,test_drive,Mercedes,GLC,2026-12-13,16:00,17:00,booked
+S049,test_drive,Lynk & Co,01,2026-12-13,10:00,11:00,booked
+S050,test_drive,Lynk & Co,01,2026-12-13,12:00,13:00,booked
+S051,test_drive,Lynk & Co,01,2026-12-13,14:00,15:00,booked
+S052,test_drive,Lynk & Co,01,2026-12-13,16:00,17:00,booked
+S053,test_drive,Jeep,Compass,2026-12-13,10:00,11:00,free
+S054,test_drive,Jeep,Compass,2026-12-13,12:00,13:00,free
+S055,test_drive,Jeep,Compass,2026-12-13,14:00,15:00,free
+S056,test_drive,Jeep,Compass,2026-12-13,16:00,17:00,booked
+S057,test_drive,Jeep,Wrangler,2026-12-13,10:00,11:00,booked
+S058,test_drive,Jeep,Wrangler,2026-12-13,12:00,13:00,free
+S059,test_drive,Jeep,Wrangler,2026-12-13,14:00,15:00,free
+S060,test_drive,Jeep,Wrangler,2026-12-13,16:00,17:00,free
+S061,test_drive,Alfa Romeo,Giulia,2026-12-13,10:00,11:00,booked
+S062,test_drive,Alfa Romeo,Giulia,2026-12-13,12:00,13:00,free
+S063,test_drive,Alfa Romeo,Giulia,2026-12-13,14:00,15:00,booked
+S064,test_drive,Alfa Romeo,Giulia,2026-12-13,16:00,17:00,free
+S065,test_drive,Alfa Romeo,Tonale,2026-12-13,10:00,11:00,free
+S066,test_drive,Alfa Romeo,Tonale,2026-12-13,12:00,13:00,free
+S067,test_drive,Alfa Romeo,Tonale,2026-12-13,14:00,15:00,free
+S068,test_drive,Alfa Romeo,Tonale,2026-12-13,16:00,17:00,free
+S069,service,Mercedes,,2026-12-13,09:00,11:00,free
+S070,service,Mercedes,,2026-12-13,11:00,13:00,free
+S071,service,Mercedes,,2026-12-13,13:00,15:00,booked
+S072,service,Lynk & Co,,2026-12-13,09:00,11:00,booked
+S073,service,Lynk & Co,,2026-12-13,11:00,13:00,free
+S074,service,Lynk & Co,,2026-12-13,13:00,15:00,booked
+S075,service,Jeep,,2026-12-13,09:00,11:00,booked
+S076,service,Jeep,,2026-12-13,11:00,13:00,free
+S077,service,Jeep,,2026-12-13,13:00,15:00,free
+S078,service,Alfa Romeo,,2026-12-13,09:00,11:00,free
+S079,service,Alfa Romeo,,2026-12-13,11:00,13:00,free
+S080,service,Alfa Romeo,,2026-12-13,13:00,15:00,free
+S081,test_drive,Mercedes,C-Class,2026-12-14,10:00,11:00,free
+S082,test_drive,Mercedes,C-Class,2026-12-14,12:00,13:00,free
+S083,test_drive,Mercedes,C-Class,2026-12-14,14:00,15:00,booked
+S084,test_drive,Mercedes,C-Class,2026-12-14,16:00,17:00,booked
+S085,test_drive,Mercedes,GLC,2026-12-14,10:00,11:00,free
+S086,test_drive,Mercedes,GLC,2026-12-14,12:00,13:00,booked
+S087,test_drive,Mercedes,GLC,2026-12-14,14:00,15:00,free
+S088,test_drive,Mercedes,GLC,2026-12-14,16:00,17:00,free
+S089,test_drive,Lynk & Co,01,2026-12-14,10:00,11:00,free
+S090,test_drive,Lynk & Co,01,2026-12-14,12:00,13:00,booked
+S091,test_drive,Lynk & Co,01,2026-12-14,14:00,15:00,free
+S092,test_drive,Lynk & Co,01,2026-12-14,16:00,17:00,free
+S093,test_drive,Jeep,Compass,2026-12-14,10:00,11:00,booked
+S094,test_drive,Jeep,Compass,2026-12-14,12:00,13:00,booked
+S095,test_drive,Jeep,Compass,2026-12-14,14:00,15:00,booked
+S096,test_drive,Jeep,Compass,2026-12-14,16:00,17:00,free
+S097,test_drive,Jeep,Wrangler,2026-12-14,10:00,11:00,free
+S098,test_drive,Jeep,Wrangler,2026-12-14,12:00,13:00,free
+S099,test_drive,Jeep,Wrangler,2026-12-14,14:00,15:00,booked
+S100,test_drive,Jeep,Wrangler,2026-12-14,16:00,17:00,free
+S101,test_drive,Alfa Romeo,Giulia,2026-12-14,10:00,11:00,free
+S102,test_drive,Alfa Romeo,Giulia,2026-12-14,12:00,13:00,free
+S103,test_drive,Alfa Romeo,Giulia,2026-12-14,14:00,15:00,free
+S104,test_drive,Alfa Romeo,Giulia,2026-12-14,16:00,17:00,free
+S105,test_drive,Alfa Romeo,Tonale,2026-12-14,10:00,11:00,booked
+S106,test_drive,Alfa Romeo,Tonale,2026-12-14,12:00,13:00,free
+S107,test_drive,Alfa Romeo,Tonale,2026-12-14,14:00,15:00,free
+S108,test_drive,Alfa Romeo,Tonale,2026-12-14,16:00,17:00,free
+S109,service,Mercedes,,2026-12-14,09:00,11:00,booked
+S110,service,Mercedes,,2026-12-14,11:00,13:00,free
+S111,service,Mercedes,,2026-12-14,13:00,15:00,booked
+S112,service,Lynk & Co,,2026-12-14,09:00,11:00,free
+S113,service,Lynk & Co,,2026-12-14,11:00,13:00,free
+S114,service,Lynk & Co,,2026-12-14,13:00,15:00,free
+S115,service,Jeep,,2026-12-14,09:00,11:00,free
+S116,service,Jeep,,2026-12-14,11:00,13:00,booked
+S117,service,Jeep,,2026-12-14,13:00,15:00,free
+S118,service,Alfa Romeo,,2026-12-14,09:00,11:00,booked
+S119,service,Alfa Romeo,,2026-12-14,11:00,13:00,free
+S120,service,Alfa Romeo,,2026-12-14,13:00,15:00,free
+S121,test_drive,Mercedes,C-Class,2026-12-15,10:00,11:00,booked
+S122,test_drive,Mercedes,C-Class,2026-12-15,12:00,13:00,free
+S123,test_drive,Mercedes,C-Class,2026-12-15,14:00,15:00,free
+S124,test_drive,Mercedes,C-Class,2026-12-15,16:00,17:00,booked
+S125,test_drive,Mercedes,GLC,2026-12-15,10:00,11:00,free
+S126,test_drive,Mercedes,GLC,2026-12-15,12:00,13:00,free
+S127,test_drive,Mercedes,GLC,2026-12-15,14:00,15:00,free
+S128,test_drive,Mercedes,GLC,2026-12-15,16:00,17:00,free
+S129,test_drive,Lynk & Co,01,2026-12-15,10:00,11:00,booked
+S130,test_drive,Lynk & Co,01,2026-12-15,12:00,13:00,free
+S131,test_drive,Lynk & Co,01,2026-12-15,14:00,15:00,booked
+S132,test_drive,Lynk & Co,01,2026-12-15,16:00,17:00,free
+S133,test_drive,Jeep,Compass,2026-12-15,10:00,11:00,free
+S134,test_drive,Jeep,Compass,2026-12-15,12:00,13:00,free
+S135,test_drive,Jeep,Compass,2026-12-15,14:00,15:00,free
+S136,test_drive,Jeep,Compass,2026-12-15,16:00,17:00,booked
+S137,test_drive,Jeep,Wrangler,2026-12-15,10:00,11:00,free
+S138,test_drive,Jeep,Wrangler,2026-12-15,12:00,13:00,free
+S139,test_drive,Jeep,Wrangler,2026-12-15,14:00,15:00,booked
+S140,test_drive,Jeep,Wrangler,2026-12-15,16:00,17:00,free
+S141,test_drive,Alfa Romeo,Giulia,2026-12-15,10:00,11:00,booked
+S142,test_drive,Alfa Romeo,Giulia,2026-12-15,12:00,13:00,free
+S143,test_drive,Alfa Romeo,Giulia,2026-12-15,14:00,15:00,free
+S144,test_drive,Alfa Romeo,Giulia,2026-12-15,16:00,17:00,booked
+S145,test_drive,Alfa Romeo,Tonale,2026-12-15,10:00,11:00,free
+S146,test_drive,Alfa Romeo,Tonale,2026-12-15,12:00,13:00,free
+S147,test_drive,Alfa Romeo,Tonale,2026-12-15,14:00,15:00,booked
+S148,test_drive,Alfa Romeo,Tonale,2026-12-15,16:00,17:00,free
+S149,service,Mercedes,,2026-12-15,09:00,11:00,free
+S150,service,Mercedes,,2026-12-15,11:00,13:00,booked
+S151,service,Mercedes,,2026-12-15,13:00,15:00,free
+S152,service,Lynk & Co,,2026-12-15,09:00,11:00,free
+S153,service,Lynk & Co,,2026-12-15,11:00,13:00,booked
+S154,service,Lynk & Co,,2026-12-15,13:00,15:00,free
+S155,service,Jeep,,2026-12-15,09:00,11:00,free
+S156,service,Jeep,,2026-12-15,11:00,13:00,free
+S157,service,Jeep,,2026-12-15,13:00,15:00,free
+S158,service,Alfa Romeo,,2026-12-15,09:00,11:00,free
+S159,service,Alfa Romeo,,2026-12-15,11:00,13:00,booked
+S160,service,Alfa Romeo,,2026-12-15,13:00,15:00,booked
+S161,test_drive,Mercedes,C-Class,2026-12-16,10:00,11:00,free
+S162,test_drive,Mercedes,C-Class,2026-12-16,12:00,13:00,free
+S163,test_drive,Mercedes,C-Class,2026-12-16,14:00,15:00,booked
+S164,test_drive,Mercedes,C-Class,2026-12-16,16:00,17:00,booked
+S165,test_drive,Mercedes,GLC,2026-12-16,10:00,11:00,booked
+S166,test_drive,Mercedes,GLC,2026-12-16,12:00,13:00,free
+S167,test_drive,Mercedes,GLC,2026-12-16,14:00,15:00,booked
+S168,test_drive,Mercedes,GLC,2026-12-16,16:00,17:00,free
+S169,test_drive,Lynk & Co,01,2026-12-16,10:00,11:00,free
+S170,test_drive,Lynk & Co,01,2026-12-16,12:00,13:00,booked
+S171,test_drive,Lynk & Co,01,2026-12-16,14:00,15:00,booked
+S172,test_drive,Lynk & Co,01,2026-12-16,16:00,17:00,free
+S173,test_drive,Jeep,Compass,2026-12-16,10:00,11:00,booked
+S174,test_drive,Jeep,Compass,2026-12-16,12:00,13:00,booked
+S175,test_drive,Jeep,Compass,2026-12-16,14:00,15:00,free
+S176,test_drive,Jeep,Compass,2026-12-16,16:00,17:00,free
+S177,test_drive,Jeep,Wrangler,2026-12-16,10:00,11:00,free
+S178,test_drive,Jeep,Wrangler,2026-12-16,12:00,13:00,free
+S179,test_drive,Jeep,Wrangler,2026-12-16,14:00,15:00,free
+S180,test_drive,Jeep,Wrangler,2026-12-16,16:00,17:00,booked
+S181,test_drive,Alfa Romeo,Giulia,2026-12-16,10:00,11:00,booked
+S182,test_drive,Alfa Romeo,Giulia,2026-12-16,12:00,13:00,free
+S183,test_drive,Alfa Romeo,Giulia,2026-12-16,14:00,15:00,free
+S184,test_drive,Alfa Romeo,Giulia,2026-12-16,16:00,17:00,free
+S185,test_drive,Alfa Romeo,Tonale,2026-12-16,10:00,11:00,free
+S186,test_drive,Alfa Romeo,Tonale,2026-12-16,12:00,13:00,free
+S187,test_drive,Alfa Romeo,Tonale,2026-12-16,14:00,15:00,free
+S188,test_drive,Alfa Romeo,Tonale,2026-12-16,16:00,17:00,booked
+S189,service,Mercedes,,2026-12-16,09:00,11:00,free
+S190,service,Mercedes,,2026-12-16,11:00,13:00,free
+S191,service,Mercedes,,2026-12-16,13:00,15:00,free
+S192,service,Lynk & Co,,2026-12-16,09:00,11:00,booked
+S193,service,Lynk & Co,,2026-12-16,11:00,13:00,booked
+S194,service,Lynk & Co,,2026-12-16,13:00,15:00,free
+S195,service,Jeep,,2026-12-16,09:00,11:00,free
+S196,service,Jeep,,2026-12-16,11:00,13:00,booked
+S197,service,Jeep,,2026-12-16,13:00,15:00,booked
+S198,service,Alfa Romeo,,2026-12-16,09:00,11:00,free
+S199,service,Alfa Romeo,,2026-12-16,11:00,13:00,free
+S200,service,Alfa Romeo,,2026-12-16,13:00,15:00,free
+S201,test_drive,Mercedes,C-Class,2026-12-17,10:00,11:00,free
+S202,test_drive,Mercedes,C-Class,2026-12-17,12:00,13:00,booked
+S203,test_drive,Mercedes,C-Class,2026-12-17,14:00,15:00,free
+S204,test_drive,Mercedes,C-Class,2026-12-17,16:00,17:00,free
+S205,test_drive,Mercedes,GLC,2026-12-17,10:00,11:00,free
+S206,test_drive,Mercedes,GLC,2026-12-17,12:00,13:00,free
+S207,test_drive,Mercedes,GLC,2026-12-17,14:00,15:00,free
+S208,test_drive,Mercedes,GLC,2026-12-17,16:00,17:00,booked
+S209,test_drive,Lynk & Co,01,2026-12-17,10:00,11:00,free
+S210,test_drive,Lynk & Co,01,2026-12-17,12:00,13:00,booked
+S211,test_drive,Lynk & Co,01,2026-12-17,14:00,15:00,free
+S212,test_drive,Lynk & Co,01,2026-12-17,16:00,17:00,booked
+S213,test_drive,Jeep,Compass,2026-12-17,10:00,11:00,free
+S214,test_drive,Jeep,Compass,2026-12-17,12:00,13:00,free
+S215,test_drive,Jeep,Compass,2026-12-17,14:00,15:00,booked
+S216,test_drive,Jeep,Compass,2026-12-17,16:00,17:00,free
+S217,test_drive,Jeep,Wrangler,2026-12-17,10:00,11:00,free
+S218,test_drive,Jeep,Wrangler,2026-12-17,12:00,13:00,free
+S219,test_drive,Jeep,Wrangler,2026-12-17,14:00,15:00,free
+S220,test_drive,Jeep,Wrangler,2026-12-17,16:00,17:00,free
+S221,test_drive,Alfa Romeo,Giulia,2026-12-17,10:00,11:00,free
+S222,test_drive,Alfa Romeo,Giulia,2026-12-17,12:00,13:00,free
+S223,test_drive,Alfa Romeo,Giulia,2026-12-17,14:00,15:00,booked
+S224,test_drive,Alfa Romeo,Giulia,2026-12-17,16:00,17:00,booked
+S225,test_drive,Alfa Romeo,Tonale,2026-12-17,10:00,11:00,free
+S226,test_drive,Alfa Romeo,Tonale,2026-12-17,12:00,13:00,free
+S227,test_drive,Alfa Romeo,Tonale,2026-12-17,14:00,15:00,free
+S228,test_drive,Alfa Romeo,Tonale,2026-12-17,16:00,17:00,free
+S229,service,Mercedes,,2026-12-17,09:00,11:00,booked
+S230,service,Mercedes,,2026-12-17,11:00,13:00,free
+S231,service,Mercedes,,2026-12-17,13:00,15:00,free
+S232,service,Lynk & Co,,2026-12-17,09:00,11:00,free
+S233,service,Lynk & Co,,2026-12-17,11:00,13:00,booked
+S234,service,Lynk & Co,,2026-12-17,13:00,15:00,free
+S235,service,Jeep,,2026-12-17,09:00,11:00,booked
+S236,service,Jeep,,2026-12-17,11:00,13:00,booked
+S237,service,Jeep,,2026-12-17,13:00,15:00,free
+S238,service,Alfa Romeo,,2026-12-17,09:00,11:00,free
+S239,service,Alfa Romeo,,2026-12-17,11:00,13:00,booked
+S240,service,Alfa Romeo,,2026-12-17,13:00,15:00,booked
+S241,test_drive,Mercedes,C-Class,2026-12-19,10:00,11:00,free
+S242,test_drive,Mercedes,C-Class,2026-12-19,12:00,13:00,booked
+S243,test_drive,Mercedes,C-Class,2026-12-19,14:00,15:00,free
+S244,test_drive,Mercedes,C-Class,2026-12-19,16:00,17:00,free
+S245,test_drive,Mercedes,GLC,2026-12-19,10:00,11:00,free
+S246,test_drive,Mercedes,GLC,2026-12-19,12:00,13:00,free
+S247,test_drive,Mercedes,GLC,2026-12-19,14:00,15:00,free
+S248,test_drive,Mercedes,GLC,2026-12-19,16:00,17:00,free
+S249,test_drive,Lynk & Co,01,2026-12-19,10:00,11:00,booked
+S250,test_drive,Lynk & Co,01,2026-12-19,12:00,13:00,free
+S251,test_drive,Lynk & Co,01,2026-12-19,14:00,15:00,booked
+S252,test_drive,Lynk & Co,01,2026-12-19,16:00,17:00,free
+S253,test_drive,Jeep,Compass,2026-12-19,10:00,11:00,free
+S254,test_drive,Jeep,Compass,2026-12-19,12:00,13:00,booked
+S255,test_drive,Jeep,Compass,2026-12-19,14:00,15:00,free
+S256,test_drive,Jeep,Compass,2026-12-19,16:00,17:00,free
+S257,test_drive,Jeep,Wrangler,2026-12-19,10:00,11:00,booked
+S258,test_drive,Jeep,Wrangler,2026-12-19,12:00,13:00,free
+S259,test_drive,Jeep,Wrangler,2026-12-19,14:00,15:00,free
+S260,test_drive,Jeep,Wrangler,2026-12-19,16:00,17:00,free
+S261,test_drive,Alfa Romeo,Giulia,2026-12-19,10:00,11:00,booked
+S262,test_drive,Alfa Romeo,Giulia,2026-12-19,12:00,13:00,booked
+S263,test_drive,Alfa Romeo,Giulia,2026-12-19,14:00,15:00,booked
+S264,test_drive,Alfa Romeo,Giulia,2026-12-19,16:00,17:00,free
+S265,test_drive,Alfa Romeo,Tonale,2026-12-19,10:00,11:00,free
+S266,test_drive,Alfa Romeo,Tonale,2026-12-19,12:00,13:00,free
+S267,test_drive,Alfa Romeo,Tonale,2026-12-19,14:00,15:00,free
+S268,test_drive,Alfa Romeo,Tonale,2026-12-19,16:00,17:00,booked
+S269,service,Mercedes,,2026-12-19,09:00,11:00,free
+S270,service,Mercedes,,2026-12-19,11:00,13:00,free
+S271,service,Mercedes,,2026-12-19,13:00,15:00,free
+S272,service,Lynk & Co,,2026-12-19,09:00,11:00,free
+S273,service,Lynk & Co,,2026-12-19,11:00,13:00,free
+S274,service,Lynk & Co,,2026-12-19,13:00,15:00,booked
+S275,service,Jeep,,2026-12-19,09:00,11:00,free
+S276,service,Jeep,,2026-12-19,11:00,13:00,booked
+S277,service,Jeep,,2026-12-19,13:00,15:00,free
+S278,service,Alfa Romeo,,2026-12-19,09:00,11:00,free
+S279,service,Alfa Romeo,,2026-12-19,11:00,13:00,booked
+S280,service,Alfa Romeo,,2026-12-19,13:00,15:00,booked
+S281,test_drive,Mercedes,C-Class,2026-12-20,10:00,11:00,booked
+S282,test_drive,Mercedes,C-Class,2026-12-20,12:00,13:00,free
+S283,test_drive,Mercedes,C-Class,2026-12-20,14:00,15:00,booked
+S284,test_drive,Mercedes,C-Class,2026-12-20,16:00,17:00,free
+S285,test_drive,Mercedes,GLC,2026-12-20,10:00,11:00,free
+S286,test_drive,Mercedes,GLC,2026-12-20,12:00,13:00,booked
+S287,test_drive,Mercedes,GLC,2026-12-20,14:00,15:00,free
+S288,test_drive,Mercedes,GLC,2026-12-20,16:00,17:00,booked
+S289,test_drive,Lynk & Co,01,2026-12-20,10:00,11:00,free
+S290,test_drive,Lynk & Co,01,2026-12-20,12:00,13:00,free
+S291,test_drive,Lynk & Co,01,2026-12-20,14:00,15:00,free
+S292,test_drive,Lynk & Co,01,2026-12-20,16:00,17:00,booked
+S293,test_drive,Jeep,Compass,2026-12-20,10:00,11:00,free
+S294,test_drive,Jeep,Compass,2026-12-20,12:00,13:00,booked
+S295,test_drive,Jeep,Compass,2026-12-20,14:00,15:00,booked
+S296,test_drive,Jeep,Compass,2026-12-20,16:00,17:00,free
+S297,test_drive,Jeep,Wrangler,2026-12-20,10:00,11:00,free
+S298,test_drive,Jeep,Wrangler,2026-12-20,12:00,13:00,booked
+S299,test_drive,Jeep,Wrangler,2026-12-20,14:00,15:00,free
+S300,test_drive,Jeep,Wrangler,2026-12-20,16:00,17:00,free
+S301,test_drive,Alfa Romeo,Giulia,2026-12-20,10:00,11:00,free
+S302,test_drive,Alfa Romeo,Giulia,2026-12-20,12:00,13:00,booked
+S303,test_drive,Alfa Romeo,Giulia,2026-12-20,14:00,15:00,booked
+S304,test_drive,Alfa Romeo,Giulia,2026-12-20,16:00,17:00,free
+S305,test_drive,Alfa Romeo,Tonale,2026-12-20,10:00,11:00,free
+S306,test_drive,Alfa Romeo,Tonale,2026-12-20,12:00,13:00,free
+S307,test_drive,Alfa Romeo,Tonale,2026-12-20,14:00,15:00,free
+S308,test_drive,Alfa Romeo,Tonale,2026-12-20,16:00,17:00,free
+S309,service,Mercedes,,2026-12-20,09:00,11:00,booked
+S310,service,Mercedes,,2026-12-20,11:00,13:00,booked
+S311,service,Mercedes,,2026-12-20,13:00,15:00,free
+S312,service,Lynk & Co,,2026-12-20,09:00,11:00,free
+S313,service,Lynk & Co,,2026-12-20,11:00,13:00,free
+S314,service,Lynk & Co,,2026-12-20,13:00,15:00,free
+S315,service,Jeep,,2026-12-20,09:00,11:00,free
+S316,service,Jeep,,2026-12-20,11:00,13:00,booked
+S317,service,Jeep,,2026-12-20,13:00,15:00,booked
+S318,service,Alfa Romeo,,2026-12-20,09:00,11:00,booked
+S319,service,Alfa Romeo,,2026-12-20,11:00,13:00,free
+S320,service,Alfa Romeo,,2026-12-20,13:00,15:00,free
+S321,test_drive,Mercedes,C-Class,2026-12-21,10:00,11:00,free
+S322,test_drive,Mercedes,C-Class,2026-12-21,12:00,13:00,free
+S323,test_drive,Mercedes,C-Class,2026-12-21,14:00,15:00,booked
+S324,test_drive,Mercedes,C-Class,2026-12-21,16:00,17:00,free
+S325,test_drive,Mercedes,GLC,2026-12-21,10:00,11:00,free
+S326,test_drive,Mercedes,GLC,2026-12-21,12:00,13:00,free
+S327,test_drive,Mercedes,GLC,2026-12-21,14:00,15:00,free
+S328,test_drive,Mercedes,GLC,2026-12-21,16:00,17:00,free
+S329,test_drive,Lynk & Co,01,2026-12-21,10:00,11:00,booked
+S330,test_drive,Lynk & Co,01,2026-12-21,12:00,13:00,free
+S331,test_drive,Lynk & Co,01,2026-12-21,14:00,15:00,free
+S332,test_drive,Lynk & Co,01,2026-12-21,16:00,17:00,free
+S333,test_drive,Jeep,Compass,2026-12-21,10:00,11:00,free
+S334,test_drive,Jeep,Compass,2026-12-21,12:00,13:00,free
+S335,test_drive,Jeep,Compass,2026-12-21,14:00,15:00,free
+S336,test_drive,Jeep,Compass,2026-12-21,16:00,17:00,booked
+S337,test_drive,Jeep,Wrangler,2026-12-21,10:00,11:00,free
+S338,test_drive,Jeep,Wrangler,2026-12-21,12:00,13:00,booked
+S339,test_drive,Jeep,Wrangler,2026-12-21,14:00,15:00,free
+S340,test_drive,Jeep,Wrangler,2026-12-21,16:00,17:00,free
+S341,test_drive,Alfa Romeo,Giulia,2026-12-21,10:00,11:00,booked
+S342,test_drive,Alfa Romeo,Giulia,2026-12-21,12:00,13:00,free
+S343,test_drive,Alfa Romeo,Giulia,2026-12-21,14:00,15:00,free
+S344,test_drive,Alfa Romeo,Giulia,2026-12-21,16:00,17:00,free
+S345,test_drive,Alfa Romeo,Tonale,2026-12-21,10:00,11:00,free
+S346,test_drive,Alfa Romeo,Tonale,2026-12-21,12:00,13:00,booked
+S347,test_drive,Alfa Romeo,Tonale,2026-12-21,14:00,15:00,booked
+S348,test_drive,Alfa Romeo,Tonale,2026-12-21,16:00,17:00,booked
+S349,service,Mercedes,,2026-12-21,09:00,11:00,free
+S350,service,Mercedes,,2026-12-21,11:00,13:00,free
+S351,service,Mercedes,,2026-12-21,13:00,15:00,free
+S352,service,Lynk & Co,,2026-12-21,09:00,11:00,booked
+S353,service,Lynk & Co,,2026-12-21,11:00,13:00,free
+S354,service,Lynk & Co,,2026-12-21,13:00,15:00,free
+S355,service,Jeep,,2026-12-21,09:00,11:00,free
+S356,service,Jeep,,2026-12-21,11:00,13:00,free
+S357,service,Jeep,,2026-12-21,13:00,15:00,free
+S358,service,Alfa Romeo,,2026-12-21,09:00,11:00,booked
+S359,service,Alfa Romeo,,2026-12-21,11:00,13:00,free
+S360,service,Alfa Romeo,,2026-12-21,13:00,15:00,booked
+S361,test_drive,Mercedes,C-Class,2026-12-22,10:00,11:00,free
+S362,test_drive,Mercedes,C-Class,2026-12-22,12:00,13:00,booked
+S363,test_drive,Mercedes,C-Class,2026-12-22,14:00,15:00,booked
+S364,test_drive,Mercedes,C-Class,2026-12-22,16:00,17:00,free
+S365,test_drive,Mercedes,GLC,2026-12-22,10:00,11:00,free
+S366,test_drive,Mercedes,GLC,2026-12-22,12:00,13:00,free
+S367,test_drive,Mercedes,GLC,2026-12-22,14:00,15:00,free
+S368,test_drive,Mercedes,GLC,2026-12-22,16:00,17:00,free
+S369,test_drive,Lynk & Co,01,2026-12-22,10:00,11:00,free
+S370,test_drive,Lynk & Co,01,2026-12-22,12:00,13:00,free
+S371,test_drive,Lynk & Co,01,2026-12-22,14:00,15:00,booked
+S372,test_drive,Lynk & Co,01,2026-12-22,16:00,17:00,free
+S373,test_drive,Jeep,Compass,2026-12-22,10:00,11:00,booked
+S374,test_drive,Jeep,Compass,2026-12-22,12:00,13:00,free
+S375,test_drive,Jeep,Compass,2026-12-22,14:00,15:00,free
+S376,test_drive,Jeep,Compass,2026-12-22,16:00,17:00,free
+S377,test_drive,Jeep,Wrangler,2026-12-22,10:00,11:00,free
+S378,test_drive,Jeep,Wrangler,2026-12-22,12:00,13:00,free
+S379,test_drive,Jeep,Wrangler,2026-12-22,14:00,15:00,free
+S380,test_drive,Jeep,Wrangler,2026-12-22,16:00,17:00,booked
+S381,test_drive,Alfa Romeo,Giulia,2026-12-22,10:00,11:00,free
+S382,test_drive,Alfa Romeo,Giulia,2026-12-22,12:00,13:00,free
+S383,test_drive,Alfa Romeo,Giulia,2026-12-22,14:00,15:00,free
+S384,test_drive,Alfa Romeo,Giulia,2026-12-22,16:00,17:00,free
+S385,test_drive,Alfa Romeo,Tonale,2026-12-22,10:00,11:00,free
+S386,test_drive,Alfa Romeo,Tonale,2026-12-22,12:00,13:00,free
+S387,test_drive,Alfa Romeo,Tonale,2026-12-22,14:00,15:00,free
+S388,test_drive,Alfa Romeo,Tonale,2026-12-22,16:00,17:00,free
+S389,service,Mercedes,,2026-12-22,09:00,11:00,free
+S390,service,Mercedes,,2026-12-22,11:00,13:00,booked
+S391,service,Mercedes,,2026-12-22,13:00,15:00,booked
+S392,service,Lynk & Co,,2026-12-22,09:00,11:00,free
+S393,service,Lynk & Co,,2026-12-22,11:00,13:00,free
+S394,service,Lynk & Co,,2026-12-22,13:00,15:00,free
+S395,service,Jeep,,2026-12-22,09:00,11:00,free
+S396,service,Jeep,,2026-12-22,11:00,13:00,free
+S397,service,Jeep,,2026-12-22,13:00,15:00,free
+S398,service,Alfa Romeo,,2026-12-22,09:00,11:00,free
+S399,service,Alfa Romeo,,2026-12-22,11:00,13:00,booked
+S400,service,Alfa Romeo,,2026-12-22,13:00,15:00,booked
+S401,test_drive,Mercedes,C-Class,2026-12-23,10:00,11:00,free
+S402,test_drive,Mercedes,C-Class,2026-12-23,12:00,13:00,free
+S403,test_drive,Mercedes,C-Class,2026-12-23,14:00,15:00,free
+S404,test_drive,Mercedes,C-Class,2026-12-23,16:00,17:00,free
+S405,test_drive,Mercedes,GLC,2026-12-23,10:00,11:00,free
+S406,test_drive,Mercedes,GLC,2026-12-23,12:00,13:00,booked
+S407,test_drive,Mercedes,GLC,2026-12-23,14:00,15:00,free
+S408,test_drive,Mercedes,GLC,2026-12-23,16:00,17:00,free
+S409,test_drive,Lynk & Co,01,2026-12-23,10:00,11:00,free
+S410,test_drive,Lynk & Co,01,2026-12-23,12:00,13:00,booked
+S411,test_drive,Lynk & Co,01,2026-12-23,14:00,15:00,booked
+S412,test_drive,Lynk & Co,01,2026-12-23,16:00,17:00,free
+S413,test_drive,Jeep,Compass,2026-12-23,10:00,11:00,free
+S414,test_drive,Jeep,Compass,2026-12-23,12:00,13:00,free
+S415,test_drive,Jeep,Compass,2026-12-23,14:00,15:00,free
+S416,test_drive,Jeep,Compass,2026-12-23,16:00,17:00,free
+S417,test_drive,Jeep,Wrangler,2026-12-23,10:00,11:00,free
+S418,test_drive,Jeep,Wrangler,2026-12-23,12:00,13:00,booked
+S419,test_drive,Jeep,Wrangler,2026-12-23,14:00,15:00,booked
+S420,test_drive,Jeep,Wrangler,2026-12-23,16:00,17:00,booked
+S421,test_drive,Alfa Romeo,Giulia,2026-12-23,10:00,11:00,booked
+S422,test_drive,Alfa Romeo,Giulia,2026-12-23,12:00,13:00,free
+S423,test_drive,Alfa Romeo,Giulia,2026-12-23,14:00,15:00,free
+S424,test_drive,Alfa Romeo,Giulia,2026-12-23,16:00,17:00,booked
+S425,test_drive,Alfa Romeo,Tonale,2026-12-23,10:00,11:00,free
+S426,test_drive,Alfa Romeo,Tonale,2026-12-23,12:00,13:00,free
+S427,test_drive,Alfa Romeo,Tonale,2026-12-23,14:00,15:00,booked
+S428,test_drive,Alfa Romeo,Tonale,2026-12-23,16:00,17:00,free
+S429,service,Mercedes,,2026-12-23,09:00,11:00,free
+S430,service,Mercedes,,2026-12-23,11:00,13:00,booked
+S431,service,Mercedes,,2026-12-23,13:00,15:00,free
+S432,service,Lynk & Co,,2026-12-23,09:00,11:00,booked
+S433,service,Lynk & Co,,2026-12-23,11:00,13:00,free
+S434,service,Lynk & Co,,2026-12-23,13:00,15:00,free
+S435,service,Jeep,,2026-12-23,09:00,11:00,booked
+S436,service,Jeep,,2026-12-23,11:00,13:00,free
+S437,service,Jeep,,2026-12-23,13:00,15:00,booked
+S438,service,Alfa Romeo,,2026-12-23,09:00,11:00,free
+S439,service,Alfa Romeo,,2026-12-23,11:00,13:00,free
+S440,service,Alfa Romeo,,2026-12-23,13:00,15:00,booked
+S441,test_drive,Mercedes,C-Class,2026-12-24,10:00,11:00,booked
+S442,test_drive,Mercedes,C-Class,2026-12-24,12:00,13:00,free
+S443,test_drive,Mercedes,C-Class,2026-12-24,14:00,15:00,free
+S444,test_drive,Mercedes,C-Class,2026-12-24,16:00,17:00,free
+S445,test_drive,Mercedes,GLC,2026-12-24,10:00,11:00,free
+S446,test_drive,Mercedes,GLC,2026-12-24,12:00,13:00,free
+S447,test_drive,Mercedes,GLC,2026-12-24,14:00,15:00,free
+S448,test_drive,Mercedes,GLC,2026-12-24,16:00,17:00,free
+S449,test_drive,Lynk & Co,01,2026-12-24,10:00,11:00,free
+S450,test_drive,Lynk & Co,01,2026-12-24,12:00,13:00,free
+S451,test_drive,Lynk & Co,01,2026-12-24,14:00,15:00,free
+S452,test_drive,Lynk & Co,01,2026-12-24,16:00,17:00,free
+S453,test_drive,Jeep,Compass,2026-12-24,10:00,11:00,free
+S454,test_drive,Jeep,Compass,2026-12-24,12:00,13:00,free
+S455,test_drive,Jeep,Compass,2026-12-24,14:00,15:00,free
+S456,test_drive,Jeep,Compass,2026-12-24,16:00,17:00,free
+S457,test_drive,Jeep,Wrangler,2026-12-24,10:00,11:00,free
+S458,test_drive,Jeep,Wrangler,2026-12-24,12:00,13:00,booked
+S459,test_drive,Jeep,Wrangler,2026-12-24,14:00,15:00,booked
+S460,test_drive,Jeep,Wrangler,2026-12-24,16:00,17:00,free
+S461,test_drive,Alfa Romeo,Giulia,2026-12-24,10:00,11:00,free
+S462,test_drive,Alfa Romeo,Giulia,2026-12-24,12:00,13:00,free
+S463,test_drive,Alfa Romeo,Giulia,2026-12-24,14:00,15:00,free
+S464,test_drive,Alfa Romeo,Giulia,2026-12-24,16:00,17:00,booked
+S465,test_drive,Alfa Romeo,Tonale,2026-12-24,10:00,11:00,booked
+S466,test_drive,Alfa Romeo,Tonale,2026-12-24,12:00,13:00,booked
+S467,test_drive,Alfa Romeo,Tonale,2026-12-24,14:00,15:00,booked
+S468,test_drive,Alfa Romeo,Tonale,2026-12-24,16:00,17:00,free
+S469,service,Mercedes,,2026-12-24,09:00,11:00,free
+S470,service,Mercedes,,2026-12-24,11:00,13:00,booked
+S471,service,Mercedes,,2026-12-24,13:00,15:00,booked
+S472,service,Lynk & Co,,2026-12-24,09:00,11:00,free
+S473,service,Lynk & Co,,2026-12-24,11:00,13:00,free
+S474,service,Lynk & Co,,2026-12-24,13:00,15:00,booked
+S475,service,Jeep,,2026-12-24,09:00,11:00,free
+S476,service,Jeep,,2026-12-24,11:00,13:00,free
+S477,service,Jeep,,2026-12-24,13:00,15:00,free
+S478,service,Alfa Romeo,,2026-12-24,09:00,11:00,booked
+S479,service,Alfa Romeo,,2026-12-24,11:00,13:00,free
+S480,service,Alfa Romeo,,2026-12-24,13:00,15:00,free
