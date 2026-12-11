@@ -83,7 +83,20 @@ message → analyze (intent + details) → save lead → check slots → draft r
 | Error | Message goes to a **manual queue** for staff |
 
 Replies are in English for English messages and in Egyptian Arabic for Arabic, Franco and mixed messages.
-Today the "brain" is rule-based (**mock mode**, `USE_MOCK=true`); the real Claude API replaces it in a later step.
+### Two brains, one agent
+The "brain" understands the message; the rest of the agent (slots, replies, approval, database) is the same for both.
+
+| `USE_MOCK` in `.env` | Brain | Needs |
+|---|---|---|
+| `true` (default) | `src/mock_brain.py`: keyword rules in English, Arabic and Franco | nothing, free |
+| `false` | `src/claude_brain.py`: Claude (`claude-opus-5-5`) with structured outputs | an Anthropic API key with credit |
+
+The Claude brain returns exactly the same fields as the mock brain (intent, brand, models, date, time, name, phone).
+Claude only *understands* the message: booking decisions stay in tested Python code, and a human approves every reply.
+
+**To use Claude:** get a key at [console.anthropic.com](https://console.anthropic.com) (API Keys; the API is pay-as-you-go,
+separate from a Claude.ai subscription), put it in `.env` as `ANTHROPIC_API_KEY=sk-ant-...` and set `USE_MOCK=false`.
+Never commit `.env` (it is in `.gitignore`).
 
 ## Status
 - [x] Project setup (folders, virtual environment, Git)
@@ -91,6 +104,6 @@ Today the "brain" is rule-based (**mock mode**, `USE_MOCK=true`); the real Claud
 - [x] Database: SQLite with messages, leads, slots, bookings, action log; double-booking blocked by the database ([design](docs/database.md))
 - [x] Business analysis (AS-IS / TO-BE, use cases, requirements, KPIs)
 - [x] Agent (mock mode): classify → extract → check slots → draft reply → save, 46 automatic tests
-- [ ] Claude API integration
+- [x] Claude API integration: built and tested with a fake client (no cost); not yet run with a real API key
 - [x] Human approval step: Streamlit screen, approve / edit / reject per role, 2-hour holds
 - [ ] KPI dashboard

@@ -8,9 +8,10 @@ The Python code of the DealerFlow AI agent.
 | `database.py` | creates the SQLite database and loads the sample data (step 4) | `python src/database.py` |
 | `mock_brain.py` | rule-based "fake AI": finds intent, car, date, time, name, phone (step 5a) | used by `agent.py` |
 | `agent.py` | the agent: analyze → lead → slots → draft reply → save (step 5b) | `python src/agent.py` |
+| `claude_brain.py` | real AI brain: Claude with structured outputs, same fields as the mock (step 7) | used by `agent.py` when `USE_MOCK=false` |
 | `approval.py` | approval rules: approve / edit / reject, expire 2-hour holds (step 6a) | used by `approval_app.py` |
 | `approval_app.py` | approval web page for staff (step 6b) | `streamlit run src/approval_app.py` |
 
 The brain is chosen with the `USE_MOCK` setting in `.env`:
-`true` = `mock_brain.py` (now), `false` = real Claude API (roadmap step 7).
+`true` = `mock_brain.py` (default), `false` = `claude_brain.py` (needs `ANTHROPIC_API_KEY` in `.env`).
 Both brains return the same dictionary, so `agent.py` does not change.
