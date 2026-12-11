@@ -8,7 +8,27 @@ An AI agent that helps a car dealership answer customer messages faster: it unde
 Dealership staff answer WhatsApp and Facebook messages by hand. Replies are slow, leads get lost, and managers have no clear numbers. See the full analysis in [docs/business-analysis.md](docs/business-analysis.md).
 
 ## Use case diagram
-![Use Case Diagram](docs/diagrams/use-case.svg)
+[![Use Case Diagram](docs/diagrams/use-case.svg)](docs/diagrams/use-case.svg)
+
+*Click the diagram to open it full size.*
+
+| UC ID | Use case | Main actor |
+|---|---|---|
+| UC-01 | Send Inquiry Message | Customer |
+| UC-02 | Process Message | System + Claude API |
+| UC-03 | Classify Intent | System |
+| UC-04 | Extract Customer Details | System |
+| UC-05 | Request Test Drive | Customer |
+| UC-06 | Book Service Appointment | Customer |
+| UC-07 | Check Available Slots | System |
+| UC-08 | Draft Reply | System |
+| UC-09 | Approve / Edit Reply | Sales Rep, Service Advisor |
+| UC-10 | Escalate Complaint | System → Customer Service |
+| UC-11 | Handle Complaint | Customer Service |
+| UC-12 | View KPI Dashboard | Branch Manager |
+| UC-13 | Manage Slots | Service Advisor |
+
+Each use case is linked to the requirements (FR-01 … FR-10) in [docs/business-analysis.md](docs/business-analysis.md#52-use-cases-and-requirements-traceability).
 
 ## Project structure
 ```

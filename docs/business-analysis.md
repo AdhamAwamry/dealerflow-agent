@@ -84,7 +84,9 @@ flowchart TD
 
 The process maps above show **how the work flows**. The use case model shows **who uses the system and what they can do with it**.
 
-![Use Case Diagram](diagrams/use-case.svg)
+[![Use Case Diagram](diagrams/use-case.svg)](diagrams/use-case.svg)
+
+*Click the diagram to open it full size.*
 
 > Note: the AI agent is **not** an actor. It is part of the system (inside the boundary). The Claude API is a **secondary actor**: an external system our system calls.
 

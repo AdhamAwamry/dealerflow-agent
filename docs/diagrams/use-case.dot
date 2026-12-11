@@ -1,23 +1,28 @@
 // DealerFlow AI — UML Use Case Diagram (source file)
-// Render: dot -Tsvg use-case.dot -o use-case.svg
+// Render (from this folder):
+//   dot -Tsvg use-case.dot -o use-case.svg
+// Layout: top-to-bottom (customer on top, staff at the bottom), so the
+// diagram is tall and narrow and stays readable on GitHub.
 digraph UseCase {
-  rankdir=LR;
+  rankdir=TB;
   newrank=true;
-  nodesep=0.35;
-  ranksep=0.9;
+  nodesep=0.3;
+  ranksep=0.55;
+  bgcolor="white";
+  pad=0.3;
   fontname="Helvetica";
-  node [fontname="Helvetica", fontsize=12];
-  edge [fontname="Helvetica", fontsize=10, arrowhead=none, color="#555555"];
+  node [fontname="Helvetica", fontsize=15, penwidth=1.6];
+  edge [fontname="Helvetica", fontsize=12, arrowhead=none, color="#555555", penwidth=1.6];
   label="DealerFlow AI — Use Case Diagram";
   labelloc=t;
-  fontsize=18;
+  fontsize=24;
 
-  // ---------- Primary actors (left) ----------
-  node [shape=box, style="rounded,filled", fillcolor="#E8F0FE", color="#3366CC"];
+  // ---------- Primary actor (top) ----------
+  node [shape=box, style="rounded,filled", fillcolor="#E8F0FE", color="#3366CC", margin="0.2,0.08"];
   Customer  [label="«actor»\nCustomer"];
 
-  // ---------- Staff actors (right) ----------
-  SalesRep   [label="«actor»\nSales Representative"];
+  // ---------- Staff actors (bottom) ----------
+  SalesRep   [label="«actor»\nSales\nRepresentative"];
   Advisor    [label="«actor»\nService Advisor"];
   CS         [label="«actor»\nCustomer Service"];
   Manager    [label="«actor»\nBranch Manager"];
@@ -28,23 +33,24 @@ digraph UseCase {
   // ---------- System boundary ----------
   subgraph cluster_system {
     label="DealerFlow AI System";
-    fontsize=14;
+    fontsize=18;
     style="rounded";
     color="#333333";
-    node [shape=ellipse, style=filled, fillcolor="#FFF7E0", color="#CC9900"];
+    penwidth=2;
+    node [shape=ellipse, style=filled, fillcolor="#FFF7E0", color="#CC9900", margin="0.05,0.03"];
 
-    UC1  [label="UC-01\nSend Inquiry Message"];
+    UC1  [label="UC-01\nSend Inquiry\nMessage"];
     UC2  [label="UC-02\nProcess Message"];
     UC3  [label="UC-03\nClassify Intent"];
-    UC4  [label="UC-04\nExtract Customer Details"];
-    UC5  [label="UC-05\nRequest Test Drive"];
-    UC6  [label="UC-06\nBook Service Appointment"];
-    UC7  [label="UC-07\nCheck Available Slots"];
+    UC4  [label="UC-04\nExtract Customer\nDetails"];
+    UC5  [label="UC-05\nRequest Test\nDrive"];
+    UC6  [label="UC-06\nBook Service\nAppointment"];
+    UC7  [label="UC-07\nCheck Available\nSlots"];
     UC8  [label="UC-08\nDraft Reply"];
-    UC9  [label="UC-09\nApprove / Edit Reply"];
-    UC10 [label="UC-10\nEscalate Complaint"];
-    UC11 [label="UC-11\nHandle Complaint"];
-    UC12 [label="UC-12\nView KPI Dashboard"];
+    UC9  [label="UC-09\nApprove / Edit\nReply"];
+    UC10 [label="UC-10\nEscalate\nComplaint"];
+    UC11 [label="UC-11\nHandle\nComplaint"];
+    UC12 [label="UC-12\nView KPI\nDashboard"];
     UC13 [label="UC-13\nManage Slots"];
   }
 
@@ -53,7 +59,7 @@ digraph UseCase {
   Customer -> UC5;
   Customer -> UC6;
 
-  UC9  -> SalesRep [dir=back, arrowtail=none];
+  UC9  -> SalesRep;
   UC9  -> Advisor;
   UC13 -> Advisor;
   UC11 -> CS;
@@ -62,18 +68,26 @@ digraph UseCase {
 
   // ---------- layout hints (do not change meaning) ----------
   { rank=min; Customer; }
-  { rank=max; SalesRep; Advisor; CS; Manager; ClaudeAPI; }
-  { rank=same; UC3; UC4; UC8; UC9; UC11; UC12; UC13; }
-  { rank=same; UC1; UC5; UC6; UC10; }
+  { rank=same; UC10; UC1; UC5; UC6; }
+  { rank=same; UC2; UC7; ClaudeAPI; }
+  { rank=same; UC3; UC4; UC8; }
+  { rank=same; UC11; UC9; UC13; UC12; }
+  { rank=max; CS; SalesRep; Advisor; Manager; }
+
+  // invisible links: only push the staff use cases down one row (no meaning)
+  UC3 -> UC11 [style=invis];
+  UC4 -> UC9  [style=invis];
+  UC8 -> UC13 [style=invis];
+  UC7 -> UC12 [style=invis];
 
   // ---------- include / extend ----------
   edge [style=dashed, arrowhead=vee, color="#996600"];
-  UC1 -> UC2  [label="«include»"];
-  UC2 -> UC3  [label="«include»"];
-  UC2 -> UC4  [label="«include»"];
-  UC2 -> UC8  [label="«include»"];
-  UC5 -> UC7  [label="«include»"];
-  UC6 -> UC7  [label="«include»"];
-  UC10 -> UC2 [label="«extend»\n(if complaint)"];
-  UC10 -> CS [style=solid, arrowhead=none, color="#555555", label=""];
+  UC1 -> UC2  [label=" «include»"];
+  UC2 -> UC3  [label=" «include»"];
+  UC2 -> UC4  [label=" «include»"];
+  UC2 -> UC8  [label=" «include»"];
+  UC5 -> UC7  [label=" «include»"];
+  UC6 -> UC7  [label=" «include»"];
+  UC10 -> UC2 [label=" «extend»\n (if complaint)"];
+  UC10 -> CS  [style=solid, arrowhead=none, color="#555555", label=""];
 }
