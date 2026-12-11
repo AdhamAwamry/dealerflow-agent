@@ -51,8 +51,22 @@ pip install -r requirements.txt
 copy .env.example .env
 python src/database.py                 # build the database with the sample data
 python src/agent.py                    # the agent processes all new messages
+streamlit run src/approval_app.py      # approval screen: open http://localhost:8501
 python -m unittest discover tests -v   # run the automatic tests
 ```
+
+## Human approval (human-in-the-loop)
+Nothing is sent to a customer without a person. On the approval screen each staff member sees only their own queue
+(Sales Rep: sales + test drives, Service Advisor: service, Customer Service: complaints, complaints first):
+
+| Action | Result |
+|---|---|
+| **Approve** | Reply is final; the held booking is **confirmed** |
+| **Edit, then approve** | Edited reply is final; the original draft is kept in the action log |
+| **Reject** | Nothing is sent; the held slot is **free** again |
+| No decision within 2 hours | The hold **expires** and the slot is freed automatically |
+
+Replies are not really sent yet (WhatsApp / Facebook connection is a future step, FR-10).
 
 ## How the agent works
 ```
@@ -78,5 +92,5 @@ Today the "brain" is rule-based (**mock mode**, `USE_MOCK=true`); the real Claud
 - [x] Business analysis (AS-IS / TO-BE, use cases, requirements, KPIs)
 - [x] Agent (mock mode): classify → extract → check slots → draft reply → save, 46 automatic tests
 - [ ] Claude API integration
-- [ ] Human approval step
+- [x] Human approval step: Streamlit screen, approve / edit / reject per role, 2-hour holds
 - [ ] KPI dashboard

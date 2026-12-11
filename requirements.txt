@@ -2,8 +2,9 @@
 # Install them (with the virtual environment active) using:
 #   pip install -r requirements.txt
 #
-# Empty for now: mock mode uses only Python's built-in libraries.
-# We will add packages here when we need them, for example:
+# The agent itself (mock mode) uses only Python's built-in libraries.
+
+streamlit==1.68.0   # step 6: approval web page (step 9: KPI dashboard)
+
+# Later:
 #   anthropic      (roadmap step 7: real Claude API)
-#   python-dotenv  (read settings from the .env file)
-#   streamlit      (roadmap step 9: dashboard)
