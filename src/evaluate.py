@@ -177,7 +177,7 @@ def markdown_section(title, csv_path, scores):
 
 def write_report(path, brain_name, sections):
     header = [
-        "# DealerFlow AI — Accuracy Report", "",
+        "# CarService Agent — Accuracy Report", "",
         f"**Brain:** {brain_name} · **Generated:** {date.today().isoformat()} · "
         "**Created by:** `python src/evaluate.py --report docs/accuracy-report.md`", "",
         "KPI from the business analysis: **more than 90% correct intent classification**.",

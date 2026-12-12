@@ -1,4 +1,4 @@
-# DealerFlow AI — Business Analysis
+# CarService Agent — Business Analysis
 
 **Author:** Adham
 **Status:** Draft v0.2 (added Use Case model)

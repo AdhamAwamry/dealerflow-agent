@@ -1,4 +1,4 @@
-# DealerFlow AI — Accuracy Report
+# CarService Agent — Accuracy Report
 
 **Brain:** mock brain (rule-based) · **Generated:** 2026-12-11 · **Created by:** `python src/evaluate.py --report docs/accuracy-report.md`
 

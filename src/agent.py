@@ -1,5 +1,5 @@
 """
-DealerFlow AI agent, version 1 (roadmap step 5)
+CarService Agent, version 1 (roadmap step 5)
 
 For every NEW message in the database:
     1. analyze   - the brain finds intent + details        (FR-02, FR-03)

@@ -29,7 +29,7 @@ INTENT_LABELS = {
     "other": "❓ Other",
 }
 
-st.set_page_config(page_title="DealerFlow AI – Approvals", page_icon="🚗", layout="wide")
+st.set_page_config(page_title="CarService Agent – Approvals", page_icon="🚗", layout="wide")
 
 # Arabic and English on one page: each paragraph chooses its own direction (right-to-left for Arabic)
 st.markdown("<style>textarea, .stMarkdown p, .stAlert p {unicode-bidi: plaintext;}</style>",
@@ -52,7 +52,7 @@ def build_demo_data():
 # Sidebar: who am I + demo tools
 # ============================================================
 
-st.sidebar.title("🚗 DealerFlow AI")
+st.sidebar.title("🚗 CarService Agent")
 role = st.sidebar.radio("I am the…", list(approval.ROLES), format_func=approval.ROLES.get)
 st.sidebar.caption("Demo only: no login yet. In a real system each staff member signs in.")
 

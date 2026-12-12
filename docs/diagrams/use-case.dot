@@ -1,4 +1,4 @@
-// DealerFlow AI — UML Use Case Diagram (source file)
+// CarService Agent — UML Use Case Diagram (source file)
 // Render (from this folder):
 //   dot -Tsvg use-case.dot -o use-case.svg
 // Layout: top-to-bottom (customer on top, staff at the bottom), so the
@@ -13,7 +13,7 @@ digraph UseCase {
   fontname="Helvetica";
   node [fontname="Helvetica", fontsize=15, penwidth=1.6];
   edge [fontname="Helvetica", fontsize=12, arrowhead=none, color="#555555", penwidth=1.6];
-  label="DealerFlow AI — Use Case Diagram";
+  label="CarService Agent — Use Case Diagram";
   labelloc=t;
   fontsize=24;
 
@@ -32,7 +32,7 @@ digraph UseCase {
 
   // ---------- System boundary ----------
   subgraph cluster_system {
-    label="DealerFlow AI System";
+    label="CarService Agent System";
     fontsize=18;
     style="rounded";
     color="#333333";

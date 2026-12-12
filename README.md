@@ -1,4 +1,4 @@
-# DealerFlow AI
+# CarService Agent
 
 **An AI agent that answers car-dealership customer messages in English, Egyptian Arabic and Franco: it understands the request, checks free test-drive and service slots, drafts a reply, and saves every lead. A human approves every reply before it is sent.**
 

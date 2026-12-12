@@ -1,4 +1,4 @@
-# CLAUDE.md — DealerFlow AI
+# CLAUDE.md — CarService Agent
 
 This file gives Claude Code the context of this project. Read it before every task.
 
@@ -12,7 +12,7 @@ This file gives Claude Code the context of this project. Read it before every ta
 - Correct my mistakes honestly. Do not just agree with me.
 
 ## What this project is
-DealerFlow AI is a portfolio project: an AI agent for a car dealership.
+CarService Agent is a portfolio project: an AI agent for a car dealership.
 It reads customer messages, understands the intent (sales inquiry, test drive, service booking, complaint), extracts details, checks available slots, drafts a reply, and saves everything in a database. A human approves replies before they are sent (human-in-the-loop). A dashboard shows KPIs.
 
 Full business analysis: `docs/business-analysis.md` (problem, stakeholders, AS-IS / TO-BE, use case model, requirements FR-01..FR-10, KPIs, scope).

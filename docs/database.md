@@ -1,4 +1,4 @@
-# DealerFlow AI — Database Design
+# CarService Agent — Database Design
 
 **Status:** v1 (roadmap step 4)
 **Technology:** SQLite, one file `data/dealerflow.db` (not saved in Git)

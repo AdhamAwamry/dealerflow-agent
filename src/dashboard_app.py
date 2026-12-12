@@ -20,7 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import database  # noqa: E402
 import kpis      # noqa: E402
 
-st.set_page_config(page_title="DealerFlow AI – Dashboard", page_icon="📊", layout="wide")
+st.set_page_config(page_title="CarService Agent – Dashboard", page_icon="📊", layout="wide")
 
 LABELS = {
     "sales_inquiry": "Sales inquiry", "test_drive": "Test drive",
@@ -80,7 +80,7 @@ def percent(value):
 # ============================================================
 
 st.title("📊 Branch Manager dashboard")
-st.caption("DealerFlow AI · demo data (30 fake customer messages) · "
+st.caption("CarService Agent · demo data (30 fake customer messages) · "
            "staff decisions are made on the approval page")
 
 if not database.DB_FILE.exists():

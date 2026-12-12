@@ -1,6 +1,6 @@
 # src/
 
-The Python code of the DealerFlow AI agent.
+The Python code of CarService Agent.
 
 | File | What it does | Run it |
 |---|---|---|

@@ -1,4 +1,4 @@
-# DealerFlow AI — Demo Video Script (about 3 minutes)
+# CarService Agent — Demo Video Script (about 3 minutes)
 
 A short screen recording for the portfolio. Speak slowly; short sentences are fine.
 You can record on Windows for free with **Xbox Game Bar** (`Win + G` → Capture → Record)
@@ -18,7 +18,7 @@ then add the link to the top of the README.
 
 | # | Time | Show on screen | Say |
 |---|---|---|---|
-| 1 | 0:00–0:20 | GitHub README, top table | "Hi, I'm Adham. This is DealerFlow AI, a portfolio project. Car dealerships in Egypt get many WhatsApp and Facebook messages. Staff answer by hand, so replies are slow and leads get lost. I built an AI agent that helps." |
+| 1 | 0:00–0:20 | GitHub README, top table | "Hi, I'm Adham. This is CarService Agent, a portfolio project. Car dealerships in Egypt get many WhatsApp and Facebook messages. Staff answer by hand, so replies are slow and leads get lost. I built an AI agent that helps." |
 | 2 | 0:20–0:40 | Scroll to the use case diagram, then open `docs/business-analysis.md` briefly | "I started with a business analysis: the AS-IS and TO-BE process, use cases, requirements and KPIs. The code links back to these requirement IDs." |
 | 3 | 0:40–1:15 | Approval page, role **Sales Representative**. Point at message **M02** (Franco: "3ayez a3mel test drive lel Jeep Compass yom el sabt…") | "This customer wrote in Franco: he wants a test drive of the Jeep Compass on Saturday morning. The agent understood the request, found a free slot on Saturday at 10, held it for 2 hours, and drafted a reply in Egyptian Arabic. Nothing is sent without a person." |
 | 4 | 1:15–1:35 | Edit one word of the M02 reply, click **Approve & send**, show the green message | "I can edit the reply and approve it. Now the booking is confirmed, and the original draft is kept in the log." |

@@ -1,6 +1,6 @@
 # data/
 
-Test data for DealerFlow AI. **All data is fake**: no real customers, names or phone numbers.
+Test data for CarService Agent. **All data is fake**: no real customers, names or phone numbers.
 
 The dealership sells **Mercedes, Lynk & Co, Jeep and Alfa Romeo**.
 "Today" in the test data is **Friday 2026-12-11** (showroom closed on Fridays).

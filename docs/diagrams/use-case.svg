@@ -9,11 +9,11 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 770.3)">
 <title>UseCase</title>
 <polygon fill="white" stroke="none" points="-21.6,21.6 -21.6,-770.3 832.62,-770.3 832.62,21.6 -21.6,21.6"/>
-<text xml:space="preserve" text-anchor="middle" x="405.51" y="-721.9" font-family="Helvetica,sans-Serif" font-size="24.00">DealerFlow AI — Use Case Diagram</text>
+<text xml:space="preserve" text-anchor="middle" x="405.51" y="-721.9" font-family="Helvetica,sans-Serif" font-size="24.00">CarService Agent — Use Case Diagram</text>
 <g id="clust1" class="cluster">
 <title>cluster_system</title>
 <path fill="white" stroke="#333333" stroke-width="2" d="M20,-98.52C20,-98.52 580,-98.52 580,-98.52 586,-98.52 592,-104.52 592,-110.52 592,-110.52 592,-625.18 592,-625.18 592,-631.18 586,-637.18 580,-637.18 580,-637.18 20,-637.18 20,-637.18 14,-637.18 8,-631.18 8,-625.18 8,-625.18 8,-110.52 8,-110.52 8,-104.52 14,-98.52 20,-98.52"/>
-<text xml:space="preserve" text-anchor="middle" x="300" y="-616.08" font-family="Helvetica,sans-Serif" font-size="18.00">DealerFlow AI System</text>
+<text xml:space="preserve" text-anchor="middle" x="300" y="-616.08" font-family="Helvetica,sans-Serif" font-size="18.00">CarService Agent System</text>
 </g>
 <!-- Customer -->
 <g id="node1" class="node">

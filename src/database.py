@@ -1,5 +1,5 @@
 """
-DealerFlow AI database (roadmap step 4)
+CarService Agent database (roadmap step 4)
 
 One SQLite file (data/dealerflow.db) with 5 tables:
     messages    - every customer message + what the agent did with it  (FR-01, FR-05, FR-08)
